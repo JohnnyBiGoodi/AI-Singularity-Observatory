@@ -1,5 +1,5 @@
 from pathlib import Path
-import json,re,shutil
+import json,re,shutil,math
 from html import escape as esc
 from datetime import date
 from urllib.parse import urlsplit
@@ -56,18 +56,44 @@ def md(s):
  return '<p>'+(''.join(parts)+esc(s[end:])).replace('\n\n','</p><p>').replace('\n','<br>')+'</p>'
 def card(x):
  t=topics[x['topic']]
- return f'''<article {attrs(date=x['date'],topic=t)}><small>{x['date']} · {t}</small><h3><a href="{x['slug']}.html">{x['title']} ↗</a></h3><p>{esc(x['body'].split(chr(10)*2)[1][:155].replace('**','').split('[')[0])}…</p><a href="{x['slug']}.html">Читать материал →</a></article>'''
+ return f'''<article {attrs(date=x['date'],topic=t)}><small>{x['date']} · {t}</small><h3><a href="{x['slug']}.html">{x['title']} ↗</a></h3><p>{esc(excerpt(x)[:155])}…</p><a href="{x['slug']}.html">Читать материал →</a></article>'''
 def event(x):
  d=x['event_date'];c=cats[x['category']];org=x['organization']
  return f'''<article {attrs(year=d[:4],org=org,cat=c)}><small>{d} · {org} / {c}</small><h3>{x['model']} · {x['title']}</h3><p>{x['achievement']}</p><small>{states[x['evidence_status']]} · </small><a href="{url(x['sources'][0])}">Источник от {x['source_date']} ↗</a></article>'''
 def test(x):return x['benchmark']+' '+x['benchmark_version']
-def bar(x):
- scale,u={'percent':(100,'%'),'points_of_42':(42,' из 42'),'solved_of_30':(30,' из 30'),'minutes_approx':(60,' мин ≈')}[x['unit']]
+def bar(x,maximum=None):
+ units={'minutes':' мин','minutes_approx':' мин (прибл.)','seconds':' с','usd':' USD','USD':' USD','usd_per_task':' USD / задачу'}
+ if x['unit'] in units:
+  scale,u=maximum,units[x['unit']]
+ else:
+  scale,u={'percent':(100,'%'),'points_of_42':(42,' из 42'),'solved_of_30':(30,' из 30'),'minutes_approx':(60,' мин ≈')}[x['unit']]
  n=float(x['score'])
- if not 0<=n<=scale or x['event_id'] not in {e['id'] for e in E}:raise ValueError(x)
+ if not math.isfinite(n) or n<0 or (scale and n>scale) or x['event_id'] not in {e['id'] for e in E}:raise ValueError(x)
  d=x['measured_date'] or x['source_date'];m=x['model_version']
- line=f'<span class="bar"><i style="width:{100*n/scale}%"></i></span>' if u!=' мин ≈' else ''
+ line=f'<span class="bar"><i style="width:{100*n/scale}%"></i></span>' if scale else ''
  return f'''<article {attrs(date=d,test=test(x),model=m,org=x['organization'])}><small>{test(x)} · {"Тест" if x['measured_date'] else "Публикация"} {d}</small><details><summary>{m} · <b>{x['score'].replace('.',',')}{u}</b>{line}</summary><p>{x['organization']} · {x['methodology']} · {x['conditions']}</p><a href="{url(x['source_url'])}">Первоисточник ↗</a></details></article>'''
+def article_chart(post):
+ ids=post.get('chart',[])
+ if not ids:return ''
+ if not isinstance(ids,list) or not 2<=len(ids)<=6 or len(set(ids))!=len(ids):
+  raise ValueError('Invalid chart IDs')
+ by_id={row['measurement_id']:row for row in S}
+ rows=[by_id[key] for key in ids]
+ first=rows[0]
+ fields='benchmark benchmark_version unit methodology conditions source_url source_date'.split()
+ if (any(not first[k] or any(row[k]!=first[k] for row in rows) for k in fields)
+     or len({row['model_version'] for row in rows})!=len(rows)
+     or ']('+first['source_url']+')' not in post['body']):
+  raise ValueError('Incompatible article chart')
+ maximum=max(float(row['score']) for row in rows) or 1
+ note='Шкала соответствует максимуму теста.' if first['unit'] in ('percent','points_of_42','solved_of_30') else 'Масштаб по наибольшему значению в этой группе.'
+ return ('<section class="comparison"><h2>'+test(first)+'</h2><p>'+note+' Раскройте строку для просмотра условий.</p>'
+         +''.join(bar(row,maximum) for row in rows)+'<a href="'+url(first['source_url'])+'">Источник измерений ↗</a></section>')
+
+def excerpt(x):
+ parts=x['body'].split('\n\n',1)
+ return parts[-1].replace('**','').split('[')[0].strip() or x['title']
+
 def values(rows,k):return [x[k] for x in rows]
 def chart(rows):return listing([bar(x) for x in rows],dict(test=('Тест и версия',map(test,rows)),model=('Модель',values(rows,'model_version')),org=('Организация',values(rows,'organization'))),True)
 def timeline(rows):return listing([event(x) for x in rows],dict(year=('Год',[x['event_date'][:4] for x in rows]),org=('Организация',values(rows,'organization')),cat=('Дисциплина',[cats[x['category']] for x in rows])))
@@ -81,12 +107,12 @@ page('news','Новости',listing(list(map(card,P)),dict(topic=('Рубрик
 for x in P:
  if not re.fullmatch('[a-z0-9-]+',x['slug']) or type(x['message'])!=int:raise ValueError()
  eventdate=' · Событие '+x['event'] if x['event'] else ''
- page(x['slug'],x['title'],f'''<div class="read"><a href="{x['topic']}.html">{topics[x['topic']]}</a><h1>{x['title']}</h1><small>Опубликовано {x['date']}{eventdate}</small>{md(x['body'])}<a href="{tg}/{x['message']}">Пост в Telegram ↗</a><h2>Читайте также</h2>'''+''.join(card(y) for y in P if y!=x)+'</div>',esc(x['body'].split('\n\n')[1][:150].replace('**','')),x)
+ page(x['slug'],x['title'],f'''<div class="read"><a href="{x['topic']}.html">{topics[x['topic']]}</a><h1>{x['title']}</h1><small>Опубликовано {x['date']}{eventdate}</small>{md(x['body'])}{article_chart(x)}<a href="{tg}/{x['message']}">Пост в Telegram ↗</a><h2>Читайте также</h2>'''+''.join(card(y) for y in P if y!=x)+'</div>',esc(excerpt(x)[:150]),x)
 for k,t in topics.items():
  rows=[x for x in E if x['category'] in dict(science=['biology','chemistry','mathematics'],agents=['agents','programming'],robots=['robotics'],models=['models']).get(k,[])]
  b=''.join(card(x) for x in P if x['topic']==k)
- if k=='reviews':b=review
- elif k=='progress':b=note+chart(S)
+ if k=='reviews':b+=review
+ elif k=='progress':b+=note+chart(S)
  elif rows or not b:b+=timeline(rows)
  page(k,t,b)
 page('about','О проекте и методология','''<div class="read"><em>Observe. Measure. Understand.</em><h2>Наблюдать. Измерять. Понимать.</h2><p>Мы собираем историю развития ИИ с 2022 года. В хронику попадают записи с проверенными источниками. Статус указывает, кто оценивал результат. Рецензирование статьи само по себе не означает независимого воспроизведения. Прогнозы остаются мнением авторов.</p><p>В новостях дата относится к публикации в канале. На диаграммах одна запись соответствует одному измерению. Пропуски не заполняются. Общего показателя приближения к AGI мы не рассчитываем.</p><img width="130" src="assets/mark.svg" alt="Орбитальный Монолит"><h2>Орбитальный Монолит</h2><p>Окружность и орбита напоминают о формах природы. Прямые грани Монолита символизируют работу разума. Пропорции 1 ∶ 4 ∶ 9 соответствуют квадратам первых трёх натуральных чисел. Золотая точка отмечает открытие на фоне неизвестности.</p></div>''')
