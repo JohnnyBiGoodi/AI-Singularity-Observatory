@@ -1,0 +1,32 @@
+Orbit Plot 1.1.0 — original SVG renderer (orbit-plot.js)
+MIT License
+Copyright (c) 2026 AI Singularity Observatory contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+This applies only to orbit-plot.js. No rights to data, marks or third-party
+materials are granted. No third-party plotting runtime or external CDN.
+METR, Time Horizon 1.1, 2026-01-29, selected historical estimates:
+https://metr.org/blog/2026-01-29-time-horizon-1-1/
+https://metr.org/time-horizons/
+Subha Ghoshal and Ali Al-Bustami, arXiv:2601.02663v1, tables II and III:
+https://arxiv.org/html/2601.02663v1
+Data attributed to these two sources: CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Selection, translated labels and formatting by Observatory. No endorsement.

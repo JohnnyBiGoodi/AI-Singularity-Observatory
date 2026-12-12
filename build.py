@@ -4,7 +4,7 @@ from html import escape as esc
 from datetime import date
 from urllib.parse import urlsplit
 from email.utils import formatdate
-import calendar
+import calendar, evolution
 D=json.load(open('data.json',encoding='utf8'))
 E,S,P=[D[k] for k in ('events','scores','posts')]
 for rows,key in [(E,'id'),(S,'measurement_id'),(P,'slug'),(P,'message'),(P,'body')]:
@@ -13,6 +13,13 @@ def url(s):
  u=urlsplit(s)
  if u.scheme!='https' or not u.hostname or u.username or u.password or '\\' in s:raise ValueError('unsafe URL')
  return esc(s)
+raw=json.loads(json.dumps(S))
+for r in raw:
+ url(r['source_url'])
+ for field in ['release_date','observed_date','measured_date','source_date']:
+  if r.get(field):date.fromisoformat(r[field])
+ if r['score']=='' or not math.isfinite(float(r['score'])):raise ValueError('nonfinite measure')
+ if 'low' in r and not 0<float(r['low'])<=float(r['score'])<=float(r['high']):raise ValueError('invalid interval')
 for x in E+S+P:
  for k in ('date','source_date','event_date','measured_date','event'):
   if x.get(k):date.fromisoformat(x[k])
@@ -26,9 +33,9 @@ out.mkdir(exist_ok=True)
 shutil.copytree('assets',out/'assets',dirs_exist_ok=True)
 base='https://johnnybigoodi.github.io/AI-Singularity-Observatory/'
 tg='https://t.me/AI1Singularity'
-nav={'index':'Главная','news':'Новости','charts':'Бенчмарки','timeline':'Хронология','topics':'Разделы','about':'О проекте'}
-topics=dict(models='Нейросети и модели',science='Научные открытия',agents='Программирование и ИИ-агенты',robots='Робототехника',agi='AGI, ASI и сингулярность',reviews='Аналитические обзоры',progress='Динамика развития ИИ')
-cats=dict(models='Модели',biology='Биология',mathematics='Математика',chemistry='Химия',programming='Программирование',agents='Агенты',benchmarks='Тестирование',robotics='Робототехника',agi_asi='AGI и ASI',physics='Физика',medicine='Медицина',ai_research='Исследования ИИ',infrastructure='Инфраструктура и энергетика',society='Общество')
+nav={'index':'Главная','progress':'AI Evolution','news':'Новости','charts':'Бенчмарки','timeline':'Хронология','topics':'Разделы','about':'О проекте'}
+topics=dict(models='Нейросети и модели',science='Научные открытия',agents='Программирование и ИИ-агенты',robots='Робототехника',agi='AGI, ASI и сингулярность',reviews='Аналитические обзоры',progress='AI Evolution')
+cats=dict(economics='Экономика',efficiency='Эффективность',models='Модели',biology='Биология',mathematics='Математика',chemistry='Химия',programming='Программирование',agents='Агенты',benchmarks='Тестирование',robotics='Робототехника',agi_asi='AGI и ASI',physics='Физика',medicine='Медицина',ai_research='Исследования ИИ',infrastructure='Инфраструктура и энергетика',society='Общество')
 states=dict(peer_reviewed='Рецензируемая работа',official_release='Официальный выпуск',developer_claim='Заявление разработчика',independent_assessment_reported='Независимая оценка',preliminary='Предварительное исследование',claim='Заявление',forecast='Прогноз',independently_confirmed='Независимое подтверждение',independent_benchmark='Независимый бенчмарк',retracted='Результат отозван')
 pages=[]
 def page(key,title,body,desc='',post=None):
@@ -58,11 +65,11 @@ def card(x):
  t=topics[x['topic']]
  return f'''<article {attrs(date=x['date'],topic=t)}><small>{x['date']} · {t}</small><h3><a href="{x['slug']}.html">{x['title']} ↗</a></h3><p>{esc(excerpt(x)[:155])}…</p><a href="{x['slug']}.html">Читать материал →</a></article>'''
 def event(x):
- d=x['event_date'];c=cats[x['category']];org=x['organization']
- return f'''<article {attrs(year=d[:4],org=org,cat=c)}><small>{d} · {org} / {c}</small><h3>{x['model']} · {x['title']}</h3><p>{x['achievement']}</p><small>{states[x['evidence_status']]} · </small><a href="{url(x['sources'][0])}">Источник от {x['source_date']} ↗</a></article>'''
+ d=x['event_date'];c=cats.get(x['category'],x['category']);org=x['organization']
+ return f'''<article {attrs(year=d[:4],org=org,cat=c)}><small>{d} · {org} / {c}</small><h3>{x['model']} · {x['title']}</h3><p>{x['achievement']}</p><small>{states.get(x['evidence_status'],'Статус уточняется')} · </small><a href="{url(x['sources'][0])}">Источник от {x['source_date']} ↗</a></article>'''
 def test(x):return x['benchmark']+' '+x['benchmark_version']
 def bar(x,maximum=None):
- units={'minutes':' мин','minutes_approx':' мин (прибл.)','seconds':' с','usd':' USD','USD':' USD','usd_per_task':' USD / задачу'}
+ units={'billion':' млрд','k_tokens':'K токенов','minutes':' мин','minutes_approx':' мин (прибл.)','seconds':' с','usd':' USD','USD':' USD','usd_per_task':' USD / задачу'}
  if x['unit'] in units:
   scale,u=maximum,units[x['unit']]
  else:
@@ -96,12 +103,12 @@ def excerpt(x):
 
 def values(rows,k):return [x[k] for x in rows]
 def chart(rows):return listing([bar(x) for x in rows],dict(test=('Тест и версия',map(test,rows)),model=('Модель',values(rows,'model_version')),org=('Организация',values(rows,'organization'))),True)
-def timeline(rows):return listing([event(x) for x in rows],dict(year=('Год',[x['event_date'][:4] for x in rows]),org=('Организация',values(rows,'organization')),cat=('Дисциплина',[cats[x['category']] for x in rows])))
+def timeline(rows):return listing([event(x) for x in rows],dict(year=('Год',[x['event_date'][:4] for x in rows]),org=('Организация',values(rows,'organization')),cat=('Дисциплина',[cats.get(x['category'],x['category']) for x in rows])))
 links='<div class="tools">'+''.join(f'<a class="box" href="{k}.html">{v} ↗</a>' for k,v in topics.items())+'</div>'
 review='''<article><em>Разбор методики</em><h2>Что означает час автономности?</h2><p>METR измеряет сложность задачи через время, которое на неё тратит специалист. Горизонт в один час означает, что модель справляется примерно с половиной задач такого масштаба. Сама попытка агента может занять совсем другое время.</p><p>Поэтому для планирования работы важны и требуемая надёжность, и цена проверки. Даже если время специалиста одинаково, исправление кода с автоматическими тестами и проверка научной гипотезы требуют разных способов контроля.</p><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">Исследование METR ↗</a></article>'''
 page('topics','Тематические разделы',links)
 page('timeline','Хронология развития ИИ',timeline(E))
-note='<p>Раскройте строку для просмотра условий. Длина полосы показывает долю от максимума конкретного теста. Сравнивайте только одинаковые методики и версии. Для неизвестной даты теста указана дата публикации.</p>'
+note='<p>Раскройте строку для просмотра условий. Для тестов с известным максимумом показана доля от полной шкалы. Сравнивайте только одинаковые методики и версии. Для неизвестной даты теста указана дата публикации.</p>'
 page('charts','Бенчмарки и результаты',note+chart(S))
 page('news','Новости',listing(list(map(card,P)),dict(topic=('Рубрика',[topics[x['topic']] for x in P])),True))
 for x in P:
@@ -112,11 +119,17 @@ for k,t in topics.items():
  rows=[x for x in E if x['category'] in dict(science=['biology','chemistry','mathematics','physics','medicine','ai_research','infrastructure'],agents=['agents','programming'],robots=['robotics'],models=['models'],agi=['agi_asi']).get(k,[])]
  b=''.join(card(x) for x in P if x['topic']==k)
  if k=='reviews':b+=review
- elif k=='progress':b+=note+chart(S)
+ elif k=='progress':b=evolution.panel(k,raw)+b+'<h2>Все результаты</h2>'+note+chart(S)
  elif rows or not b:b+=timeline(rows)
  page(k,t,b)
+for k,(label,lead,mode) in evolution.AREAS.items():
+ if k=='progress':continue
+ extra=evolution.panel(k,raw)
+ if mode=='science':
+  extra+=timeline([x for x in E if x['category'] in ['mathematics','physics','chemistry','biology','medicine','ai_research','infrastructure']])
+ page(k,label,extra,lead)
 page('about','О проекте и методология','''<div class="read"><em>Observe. Measure. Understand.</em><h2>Наблюдать. Измерять. Понимать.</h2><p>Мы собираем историю развития ИИ с 2022 года. В хронику попадают записи с проверенными источниками. Статус указывает, кто оценивал результат. Рецензирование статьи само по себе не означает независимого воспроизведения. Прогнозы остаются мнением авторов.</p><p>В новостях дата относится к публикации в канале. На диаграммах одна запись соответствует одному измерению. Пропуски не заполняются. Общего показателя приближения к AGI мы не рассчитываем.</p><img width="130" src="assets/mark.svg" alt="Орбитальный Монолит"><h2>Орбитальный Монолит</h2><p>Окружность и орбита напоминают о формах природы. Прямые грани Монолита символизируют работу разума. Пропорции 1 ∶ 4 ∶ 9 соответствуют квадратам первых трёх натуральных чисел. Золотая точка отмечает открытие на фоне неизвестности.</p></div>''')
-page('index','Обсерватория искусственного интеллекта',f'''<div class="hero"><em>AI Singularity Observatory</em><h1>Наблюдая за<br>эволюцией<br>интеллекта</h1><p>Наблюдать. Измерять. Понимать.</p><a class="cta" href="timeline.html">Изучить хронологию →</a> <a href="{tg}">Подписаться в Telegram ↗</a></div><div class="stats"><span><b>{len(E)}</b> событий</span><span><b>{len(S)}</b> измерений</span><span><b>{len(set(map(test,S)))}</b> версий тестов</span><span><b>2022</b> начало архива</span></div><div class="cols"><div><div class="row"><h2>Последние новости</h2><a href="news.html">Все новости →</a></div>'''+''.join(map(card,P[:3]))+'''</div><div><div class="row"><h2>Результаты тестов</h2><a href="charts.html">Все данные →</a></div>'''+''.join(map(bar,S[:4]))+'</div></div><h2>Ключевые события</h2><div class="grid">'+''.join(event(x) for x in E if x['significance']=='A')+'</div><h2>Аналитика</h2>'+review+'<h2>Разделы</h2>'+links)
+page('index','Обсерватория искусственного интеллекта',f'''<div class="hero"><em>AI Singularity Observatory</em><h1>Наблюдая за<br>эволюцией<br>интеллекта</h1><p>Наблюдать. Измерять. Понимать.</p><a class="cta" href="timeline.html">Изучить хронологию →</a> <a href="{tg}">Подписаться в Telegram ↗</a></div><div class="stats"><span><b>{len(E)}</b> событий</span><span><b>{len(S)}</b> измерений</span><span><b>{len(set(map(test,S)))}</b> версий тестов</span><span><b>2022</b> начало архива</span></div><div class="row"><h2><a href="progress.html">AI Evolution ↗</a></h2><small>Сравнение моделей · Горизонт задач · Цена и время</small></div><div class="cols"><div><div class="row"><h2>Последние новости</h2><a href="news.html">Все новости →</a></div>'''+''.join(map(card,P[:3]))+'''</div><div><div class="row"><h2>Результаты тестов</h2><a href="charts.html">Все данные →</a></div>'''+''.join(map(bar,[x for x in S if x["unit"]=="percent"][:4]))+'</div></div><h2>Ключевые события</h2><div class="grid">'+''.join(event(x) for x in E if x['significance']=='A')+'</div><h2>Аналитика</h2>'+review+'<h2>Разделы</h2>'+links)
 (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 (out/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+('' if k=='index' else k+'.html')+'</loc></url>' for k in pages)+'</urlset>')
 (out/'rss.xml').write_text(f'<rss version="2.0"><channel><title>AI Singularity Observatory</title><link>{base}</link><description>Новости ИИ</description>'+''.join(f"""<item><title>{x['title']}</title><link>{base}{x['slug']}.html</link><guid>{base}{x['slug']}.html</guid><pubDate>{formatdate(calendar.timegm(date.fromisoformat(x['date']).timetuple()),usegmt=True)}</pubDate></item>""" for x in P)+'</channel></rss>',encoding='utf8')

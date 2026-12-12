@@ -1,5 +1,5 @@
 from pathlib import Path
-import re,json,xml.etree.ElementTree as ET,subprocess,tempfile,shutil
+import sys,re,json,xml.etree.ElementTree as ET,subprocess,tempfile,shutil
 root=Path('docs')
 verification='google2f95663d36080f95.html'
 assert (root/verification).read_bytes()==(Path('assets')/verification).read_bytes()==b'google-site-verification: google2f95663d36080f95.html'
@@ -18,6 +18,18 @@ with tempfile.TemporaryDirectory() as tmp:
  def fail():
   (Path(tmp)/'data.json').write_text(json.dumps(data))
   assert subprocess.run(['python',str(Path('build.py').resolve())],cwd=tmp,capture_output=True).returncode
- data['events'].append(data['events'][0]);fail();data['events'].pop()
- data['events'][0]['sources']=['javascript:alert(1)'];fail()
+ if data['events']:
+  data['events'].append(data['events'][0]);fail();data['events'].pop()
+  data['events'][0]['sources']=['javascript:alert(1)'];fail()
+ # The landing pages must build even before the first observation.
+ empty={'events':[],'scores':[],'posts':[]}
+ (Path(tmp)/'data.json').write_text(json.dumps(empty))
+ subprocess.run([sys.executable,str(Path('build.py').resolve())],cwd=tmp,check=True,capture_output=True)
+ assert (Path(tmp)/'docs/progress.html').is_file()
+for name in ['progress','autonomy','economics','efficiency','coding','mathematics','generations']:
+ html=(root/(name+'.html')).read_text(encoding='utf8')
+ raw=re.search(r'<script type="application/json" id="points">(.*?)</script>',html,re.S)
+ assert raw and json.loads(raw[1])==json.load(open('data.json',encoding='utf8'))['scores']
+for name in ['discoveries','road-to-agi']:
+ assert (root/(name+'.html')).is_file()
 print('OK',len(files))
