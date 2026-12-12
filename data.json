@@ -1,6 +1,23 @@
 {
   "events": [
     {
+      "achievement": "Клэй прокомментировал заявление Альпёге о формально проверенном доказательстве. Институт по-прежнему относит задачу к активным; экспертное признание не установлено.",
+      "category": "mathematics",
+      "event_date": "2026-12-04",
+      "evidence_status": "claim",
+      "id": "2026-12-04-riemann-claim-clay",
+      "model": "Claude (версия не указана)",
+      "organization": "Clay Mathematics Institute",
+      "significance": null,
+      "source_date": "2026-12-04",
+      "sources": [
+        "https://www.claymath.org/news/millennium-prize-problems-update/",
+        "https://github.com/leanprover-community/riemann-hypothesis",
+        "https://www.claymath.org/millennium/riemann-hypothesis/"
+      ],
+      "title": "Комментарий Клэя о заявленном доказательстве гипотезы Римана"
+    },
+    {
       "achievement": "Обучение с подкреплением используется для поиска корректных алгоритмов матричного умножения.",
       "category": "programming",
       "event_date": "2022-10-05",
@@ -389,6 +406,53 @@
         "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
       ],
       "title": "Представлена AlphaGenome 2"
+    },
+    {
+      "achievement": "В симуляционных тестах модели находят варианты разгрузки за миллисекунды. Результаты заявлены авторами; испытания в диспетчерской не показаны.",
+      "category": "infrastructure",
+      "event_date": "2026-12-11",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-11-canos-grid",
+      "model": "CANOS-PST / CANOS-Switch",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2026-12-11",
+      "sources": [
+        "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+      ],
+      "title": "Модели для разгрузки электросетей"
+    },
+    {
+      "achievement": "Выпущена новая модель; Vals AI оценил её на Terminal-Bench 4.1 отдельно от анонса OpenAI.",
+      "category": "models",
+      "event_date": "2026-12-11",
+      "evidence_status": "official_release",
+      "id": "2026-12-11-gpt63-astra",
+      "model": "GPT-6.3 Astra",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2026-12-11",
+      "sources": [
+        "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+      ],
+      "title": "Выпуск GPT-6.3 Astra"
+    },
+    {
+      "achievement": "За 32 дня агенты предложили два доказательства существования α-эйнштейновых метрик, меняли подход и повторно использовали промежуточные результаты. Авторы сообщают о 467 проверках отдельными сессиями агентов; человеческая проверка ещё идёт.",
+      "category": "mathematics",
+      "event_date": "2026-11-01",
+      "evidence_status": "preliminary",
+      "id": "2026-12-10-seek-math",
+      "model": "SEEK-MATH",
+      "organization": "Авторы SEEK-MATH",
+      "significance": "B",
+      "source_date": "2026-12-10",
+      "sources": [
+        "https://arxiv.org/abs/2612.16233",
+        "https://arxiv.org/html/2612.16233v1"
+      ],
+      "title": "Два агентных доказательства в геометрическом анализе"
     }
   ],
   "posts": [
@@ -590,6 +654,156 @@
       "score": "51.7",
       "source_date": "2026-04-23",
       "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt63-score",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.3 Astra",
+      "organization": "Vals AI",
+      "score": "71.72",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt63-cost",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.3 Astra",
+      "organization": "Vals AI",
+      "score": "5.53",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt63-duration",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.3 Astra",
+      "organization": "Vals AI",
+      "score": "1951",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt62-score",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.2 Astra",
+      "organization": "Vals AI",
+      "score": "65.66",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt62-cost",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.2 Astra",
+      "organization": "Vals AI",
+      "score": "4.69",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "4.1",
+      "conditions": "Mini-SWE-agent; рейтинг обновлён 2026-12-10; дата теста не указана",
+      "event_id": "2026-12-11-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "vals-tb41-20261212-gpt62-duration",
+      "methodology": "Terminal-Bench 4.1, таблица Vals AI",
+      "model_version": "GPT-6.2 Astra",
+      "organization": "Vals AI",
+      "score": "2057",
+      "source_date": "2026-12-10",
+      "source_url": "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "CANOS-PST synthetic grid",
+      "benchmark_version": "",
+      "conditions": "Синтетическая сеть на основе реалистичных данных; оценка разработчика",
+      "event_id": "2026-12-11-canos-grid",
+      "measured_date": "",
+      "measurement_id": "canos-pst-sim-overload",
+      "methodology": "Снижение суммарной перегрузки в моделировании по данным авторов",
+      "model_version": "CANOS-PST",
+      "organization": "Google DeepMind",
+      "score": "31",
+      "source_date": "2026-12-11",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "CANOS-Switch synthetic grid",
+      "benchmark_version": "",
+      "conditions": "Один синтетический сценарий CANOS-Switch; оценка разработчика",
+      "event_id": "2026-12-11-canos-grid",
+      "measured_date": "",
+      "measurement_id": "canos-switch-sim-overload",
+      "methodology": "Снижение суммарной перегрузки в моделировании по данным авторов",
+      "model_version": "CANOS-Switch",
+      "organization": "Google DeepMind",
+      "score": "21",
+      "source_date": "2026-12-11",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "CANOS-Switch synthetic grid",
+      "benchmark_version": "",
+      "conditions": "Один синтетический сценарий CANOS-Switch; оценка разработчика",
+      "event_id": "2026-12-11-canos-grid",
+      "measured_date": "",
+      "measurement_id": "canos-approx-sim-overload",
+      "methodology": "Снижение суммарной перегрузки в моделировании по данным авторов",
+      "model_version": "Быстрый приближённый оптимизатор",
+      "organization": "Google DeepMind",
+      "score": "10",
+      "source_date": "2026-12-11",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "CANOS-Switch synthetic grid",
+      "benchmark_version": "",
+      "conditions": "Один синтетический сценарий CANOS-Switch; оценка разработчика",
+      "event_id": "2026-12-11-canos-grid",
+      "measured_date": "",
+      "measurement_id": "canos-exact-sim-overload",
+      "methodology": "Снижение суммарной перегрузки в моделировании по данным авторов",
+      "model_version": "Точный оптимизатор",
+      "organization": "Google DeepMind",
+      "score": "20",
+      "source_date": "2026-12-11",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
       "unit": "percent"
     }
   ]
