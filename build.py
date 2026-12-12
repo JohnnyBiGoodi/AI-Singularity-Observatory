@@ -122,4 +122,6 @@ page('index','Обсерватория искусственного интелл
 (out/'rss.xml').write_text(f'<rss version="2.0"><channel><title>AI Singularity Observatory</title><link>{base}</link><description>Новости ИИ</description>'+''.join(f"""<item><title>{x['title']}</title><link>{base}{x['slug']}.html</link><guid>{base}{x['slug']}.html</guid><pubDate>{formatdate(calendar.timegm(date.fromisoformat(x['date']).timetuple()),usegmt=True)}</pubDate></item>""" for x in P)+'</channel></rss>',encoding='utf8')
 for f in out.glob('*.html'):
  if f.stem not in pages:f.unlink()
+# Preserve Google Search Console verification across every build.
+shutil.copyfile('assets/google2f95663d36080f95.html',out/'google2f95663d36080f95.html')
 print(len(pages),'pages')

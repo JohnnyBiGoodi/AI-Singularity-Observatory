@@ -1,7 +1,9 @@
 from pathlib import Path
 import re,json,xml.etree.ElementTree as ET,subprocess,tempfile,shutil
 root=Path('docs')
-files=list(root.glob('*.html'))
+verification='google2f95663d36080f95.html'
+assert (root/verification).read_bytes()==(Path('assets')/verification).read_bytes()==b'google-site-verification: google2f95663d36080f95.html'
+files=[f for f in root.glob('*.html') if f.name!=verification]
 assert len(files)==len(ET.parse(root/'sitemap.xml').getroot())
 data=json.loads(Path('data.json').read_text(encoding='utf8'))
 assert len(ET.parse(root/'rss.xml').findall('.//item'))==len(data['posts'])
