@@ -28,8 +28,8 @@ base='https://johnnybigoodi.github.io/AI-Singularity-Observatory/'
 tg='https://t.me/AI1Singularity'
 nav={'index':'Главная','news':'Новости','charts':'Бенчмарки','timeline':'Хронология','topics':'Разделы','about':'О проекте'}
 topics=dict(models='Нейросети и модели',science='Научные открытия',agents='Программирование и ИИ-агенты',robots='Робототехника',agi='AGI, ASI и сингулярность',reviews='Аналитические обзоры',progress='Динамика развития ИИ')
-cats=dict(models='Модели',biology='Биология',mathematics='Математика',chemistry='Химия',programming='Программирование',agents='Агенты',benchmarks='Тестирование',robotics='Робототехника')
-states=dict(peer_reviewed='Рецензируемая работа',official_release='Официальный выпуск',developer_claim='Заявление разработчика',independent_assessment_reported='Независимая оценка',preliminary='Предварительное исследование',claim='Заявление',forecast='Прогноз',independently_confirmed='Независимое подтверждение')
+cats=dict(models='Модели',biology='Биология',mathematics='Математика',chemistry='Химия',programming='Программирование',agents='Агенты',benchmarks='Тестирование',robotics='Робототехника',agi_asi='AGI и ASI',physics='Физика',medicine='Медицина',ai_research='Исследования ИИ',infrastructure='Инфраструктура и энергетика',society='Общество')
+states=dict(peer_reviewed='Рецензируемая работа',official_release='Официальный выпуск',developer_claim='Заявление разработчика',independent_assessment_reported='Независимая оценка',preliminary='Предварительное исследование',claim='Заявление',forecast='Прогноз',independently_confirmed='Независимое подтверждение',independent_benchmark='Независимый бенчмарк',retracted='Результат отозван')
 pages=[]
 def page(key,title,body,desc='',post=None):
  if not re.fullmatch('[a-z0-9-]+',key) or key in pages:raise ValueError(key)
@@ -109,7 +109,7 @@ for x in P:
  eventdate=' · Событие '+x['event'] if x['event'] else ''
  page(x['slug'],x['title'],f'''<div class="read"><a href="{x['topic']}.html">{topics[x['topic']]}</a><h1>{x['title']}</h1><small>Опубликовано {x['date']}{eventdate}</small>{md(x['body'])}{article_chart(x)}<a href="{tg}/{x['message']}">Пост в Telegram ↗</a><h2>Читайте также</h2>'''+''.join(card(y) for y in P if y!=x)+'</div>',esc(excerpt(x)[:150]),x)
 for k,t in topics.items():
- rows=[x for x in E if x['category'] in dict(science=['biology','chemistry','mathematics'],agents=['agents','programming'],robots=['robotics'],models=['models']).get(k,[])]
+ rows=[x for x in E if x['category'] in dict(science=['biology','chemistry','mathematics','physics','medicine','ai_research','infrastructure'],agents=['agents','programming'],robots=['robotics'],models=['models'],agi=['agi_asi']).get(k,[])]
  b=''.join(card(x) for x in P if x['topic']==k)
  if k=='reviews':b+=review
  elif k=='progress':b+=note+chart(S)
