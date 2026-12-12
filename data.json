@@ -1,596 +1,596 @@
 {
   "events": [
     {
-      "id": "2022-10-05-alphatensor",
-      "event_date": "2022-10-05",
-      "source_date": "2022-10-05",
-      "organization": "DeepMind",
-      "model": "AlphaTensor",
-      "title": "Алгоритмы матричного умножения",
       "achievement": "Обучение с подкреплением используется для поиска корректных алгоритмов матричного умножения.",
       "category": "programming",
+      "event_date": "2022-10-05",
       "evidence_status": "peer_reviewed",
+      "id": "2022-10-05-alphatensor",
+      "model": "AlphaTensor",
+      "organization": "DeepMind",
+      "significance": "A",
+      "source_date": "2022-10-05",
       "sources": [
         "https://deepmind.google/blog/discovering-novel-algorithms-with-alphatensor/"
       ],
-      "significance": "A"
+      "title": "Алгоритмы матричного умножения"
     },
     {
-      "id": "2022-11-30-chatgpt",
-      "event_date": "2022-11-30",
-      "source_date": "2022-11-30",
-      "organization": "OpenAI",
-      "model": "ChatGPT (GPT-3.5 series)",
-      "title": "Публичный исследовательский выпуск ChatGPT",
       "achievement": "Диалоговая модель стала доступна широкому кругу пользователей.",
       "category": "models",
+      "event_date": "2022-11-30",
       "evidence_status": "official_release",
+      "id": "2022-11-30-chatgpt",
+      "model": "ChatGPT (GPT-3.5 series)",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2022-11-30",
       "sources": [
         "https://openai.com/index/chatgpt/"
       ],
-      "significance": "B"
+      "title": "Публичный исследовательский выпуск ChatGPT"
     },
     {
-      "id": "2023-03-14-gpt4",
-      "event_date": "2023-03-14",
-      "source_date": "2023-03-14",
-      "organization": "OpenAI",
-      "model": "GPT-4",
-      "title": "Представлен GPT-4",
       "achievement": "Модель принимает текст и изображения и генерирует текст; доступность функций при выпуске различалась.",
       "category": "models",
+      "event_date": "2023-03-14",
       "evidence_status": "official_release",
+      "id": "2023-03-14-gpt4",
+      "model": "GPT-4",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2023-03-14",
       "sources": [
         "https://openai.com/index/gpt-4-research/"
       ],
-      "significance": "B"
+      "title": "Представлен GPT-4"
     },
     {
-      "id": "2023-06-07-alphadev",
-      "event_date": "2023-06-07",
-      "source_date": "2023-06-07",
-      "organization": "DeepMind",
-      "model": "AlphaDev",
-      "title": "Поиск алгоритмов сортировки",
       "achievement": "Новые алгоритмы низкого уровня, найденные обучением с подкреплением; улучшения интегрированы в библиотеку LLVM libc++.",
       "category": "programming",
+      "event_date": "2023-06-07",
       "evidence_status": "peer_reviewed",
+      "id": "2023-06-07-alphadev",
+      "model": "AlphaDev",
+      "organization": "DeepMind",
+      "significance": "A",
+      "source_date": "2023-06-07",
       "sources": [
         "https://deepmind.google/blog/alphadev-discovers-faster-sorting-algorithms/"
       ],
-      "significance": "A"
+      "title": "Поиск алгоритмов сортировки"
     },
     {
-      "id": "2023-07-18-llama2",
-      "event_date": "2023-07-18",
-      "source_date": "2023-07-18",
-      "organization": "Meta",
-      "model": "Llama 2",
-      "title": "Выпуск Llama 2",
       "achievement": "Веса моделей 7–70 млрд параметров доступны по специальной лицензии; не безусловно открытая лицензия.",
       "category": "models",
+      "event_date": "2023-07-18",
       "evidence_status": "official_release",
+      "id": "2023-07-18-llama2",
+      "model": "Llama 2",
+      "organization": "Meta",
+      "significance": "B",
+      "source_date": "2023-07-18",
       "sources": [
         "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/"
       ],
-      "significance": "B"
+      "title": "Выпуск Llama 2"
     },
     {
-      "id": "2023-11-29-gnome",
-      "event_date": "2023-11-29",
-      "source_date": "2023-11-29",
-      "organization": "Google DeepMind",
-      "model": "GNoME",
-      "title": "Предсказание устойчивых материалов",
       "achievement": "Графовые нейросети использованы для поиска потенциально устойчивых кристаллических структур; предсказание не означает экспериментального синтеза всех материалов.",
       "category": "chemistry",
+      "event_date": "2023-11-29",
       "evidence_status": "peer_reviewed",
+      "id": "2023-11-29-gnome",
+      "model": "GNoME",
+      "organization": "Google DeepMind",
+      "significance": "A",
+      "source_date": "2023-11-29",
       "sources": [
         "https://deepmind.google/blog/millions-of-new-materials-discovered-with-deep-learning/"
       ],
-      "significance": "A"
+      "title": "Предсказание устойчивых материалов"
     },
     {
-      "id": "2023-12-06-gemini1",
-      "event_date": "2023-12-06",
-      "source_date": "2023-12-06",
-      "organization": "Google DeepMind",
-      "model": "Gemini 1.0",
-      "title": "Представлено семейство Gemini",
       "achievement": "Анонс мультимодальных Ultra, Pro и Nano; даты доступности различаются.",
       "category": "models",
+      "event_date": "2023-12-06",
       "evidence_status": "official_release",
+      "id": "2023-12-06-gemini1",
+      "model": "Gemini 1.0",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2023-12-06",
       "sources": [
         "https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/"
       ],
-      "significance": "B"
+      "title": "Представлено семейство Gemini"
     },
     {
-      "id": "2024-01-17-alphageometry",
-      "event_date": "2024-01-17",
-      "source_date": "2024-01-17",
-      "organization": "Google DeepMind",
-      "model": "AlphaGeometry",
-      "title": "Олимпиадная геометрия",
       "achievement": "Система решила 25 из 30 задач IMO-AG-30; прежний лучший подход решил 10.",
       "category": "mathematics",
+      "event_date": "2024-01-17",
       "evidence_status": "peer_reviewed",
+      "id": "2024-01-17-alphageometry",
+      "model": "AlphaGeometry",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2024-01-17",
       "sources": [
         "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/"
       ],
-      "significance": "B"
+      "title": "Олимпиадная геометрия"
     },
     {
-      "id": "2024-04-18-llama3",
-      "event_date": "2024-04-18",
-      "source_date": "2024-04-18",
-      "organization": "Meta",
-      "model": "Llama 3 8B / 70B",
-      "title": "Выпуск Llama 3",
       "achievement": "Выпущены модели с доступными весами под лицензией Meta.",
       "category": "models",
+      "event_date": "2024-04-18",
       "evidence_status": "official_release",
+      "id": "2024-04-18-llama3",
+      "model": "Llama 3 8B / 70B",
+      "organization": "Meta",
+      "significance": "B",
+      "source_date": "2024-04-18",
       "sources": [
         "https://ai.meta.com/blog/meta-llama-3-meta-ai-responsibility/"
       ],
-      "significance": "B"
+      "title": "Выпуск Llama 3"
     },
     {
-      "id": "2024-05-08-alphafold3",
-      "event_date": "2024-05-08",
-      "source_date": "2024-05-08",
-      "organization": "Google DeepMind / Isomorphic Labs",
-      "model": "AlphaFold 3",
-      "title": "Моделирование биомолекулярных комплексов",
       "achievement": "Предсказание структуры и взаимодействий белков, нуклеиновых кислот и других молекул; не замена экспериментальному подтверждению.",
       "category": "biology",
+      "event_date": "2024-05-08",
       "evidence_status": "official_release",
+      "id": "2024-05-08-alphafold3",
+      "model": "AlphaFold 3",
+      "organization": "Google DeepMind / Isomorphic Labs",
+      "significance": "A",
+      "source_date": "2024-05-08",
       "sources": [
         "https://deepmind.google/science/alphafold/"
       ],
-      "significance": "A"
+      "title": "Моделирование биомолекулярных комплексов"
     },
     {
-      "id": "2024-05-13-gpt4o",
-      "event_date": "2024-05-13",
-      "source_date": "2024-05-13",
-      "organization": "OpenAI",
-      "model": "GPT-4o",
-      "title": "Мультимодальная модель GPT-4o",
       "achievement": "Представлено объединённое взаимодействие с текстом, изображениями и аудио; функции развёртывались поэтапно.",
       "category": "models",
+      "event_date": "2024-05-13",
       "evidence_status": "official_release",
+      "id": "2024-05-13-gpt4o",
+      "model": "GPT-4o",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2024-05-13",
       "sources": [
         "https://openai.com/index/hello-gpt-4o/"
       ],
-      "significance": "B"
+      "title": "Мультимодальная модель GPT-4o"
     },
     {
-      "id": "2024-07-25-imo2024",
-      "event_date": "2024-07-25",
-      "source_date": "2024-07-25",
-      "organization": "Google DeepMind",
-      "model": "AlphaProof + AlphaGeometry 2",
-      "title": "Серебряный уровень IMO 2024",
       "achievement": "28 из 42 баллов; формализация задач с помощью человека, длительные вычисления, не участие в соревновании как ученик.",
       "category": "mathematics",
+      "event_date": "2024-07-25",
       "evidence_status": "developer_claim",
+      "id": "2024-07-25-imo2024",
+      "model": "AlphaProof + AlphaGeometry 2",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2024-07-25",
       "sources": [
         "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
       ],
-      "significance": "B"
+      "title": "Серебряный уровень IMO 2024"
     },
     {
-      "id": "2024-09-12-o1preview",
-      "event_date": "2024-09-12",
-      "source_date": "2024-09-12",
-      "organization": "OpenAI",
-      "model": "o1-preview",
-      "title": "Предварительный выпуск reasoning-модели o1",
       "achievement": "Увеличение вычислений при выводе и обучение рассуждениям; предварительный выпуск.",
       "category": "models",
+      "event_date": "2024-09-12",
       "evidence_status": "official_release",
+      "id": "2024-09-12-o1preview",
+      "model": "o1-preview",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2024-09-12",
       "sources": [
         "https://openai.com/index/learning-to-reason-with-llms/"
       ],
-      "significance": "B"
+      "title": "Предварительный выпуск reasoning-модели o1"
     },
     {
-      "id": "2025-01-06-sonnet35-swe",
-      "event_date": "2025-01-06",
-      "source_date": "2025-01-06",
-      "organization": "Anthropic",
-      "model": "Claude 3.5 Sonnet (updated October 2024)",
-      "title": "Отчёт о SWE-bench Verified",
       "achievement": "Разработчик сообщил 49% решённых задач с агентной обвязкой и двумя инструментами.",
       "category": "benchmarks",
+      "event_date": "2025-01-06",
       "evidence_status": "developer_claim",
+      "id": "2025-01-06-sonnet35-swe",
+      "model": "Claude 3.5 Sonnet (updated October 2024)",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2025-01-06",
       "sources": [
         "https://www.anthropic.com/research/swe-bench-sonnet"
       ],
-      "significance": "B"
+      "title": "Отчёт о SWE-bench Verified"
     },
     {
-      "id": "2025-01-20-deepseek-r1",
-      "event_date": "2025-01-20",
-      "source_date": "2025-01-20",
-      "organization": "DeepSeek",
-      "model": "DeepSeek-R1",
-      "title": "Выпуск DeepSeek-R1",
       "achievement": "Опубликована reasoning-модель с доступными весами.",
       "category": "models",
+      "event_date": "2025-01-20",
       "evidence_status": "official_release",
+      "id": "2025-01-20-deepseek-r1",
+      "model": "DeepSeek-R1",
+      "organization": "DeepSeek",
+      "significance": "B",
+      "source_date": "2025-01-20",
       "sources": [
         "https://deepseek.com/en/news/deepseek-r1/"
       ],
-      "significance": "B"
+      "title": "Выпуск DeepSeek-R1"
     },
     {
-      "id": "2025-03-19-metr-horizon",
-      "event_date": "2025-03-19",
-      "source_date": "2025-03-19",
-      "organization": "METR",
-      "model": "Claude 3.7 Sonnet",
-      "title": "Оценка горизонта автономных задач",
       "achievement": "Для Claude 3.7 Sonnet оценён 50%-й горизонт порядка часа человеческой работы; историческая оценка удвоения около семи месяцев на выборке METR.",
       "category": "agents",
+      "event_date": "2025-03-19",
       "evidence_status": "independent_assessment_reported",
+      "id": "2025-03-19-metr-horizon",
+      "model": "Claude 3.7 Sonnet",
+      "organization": "METR",
+      "significance": "B",
+      "source_date": "2025-03-19",
       "sources": [
         "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
       ],
-      "significance": "B"
+      "title": "Оценка горизонта автономных задач"
     },
     {
-      "id": "2025-03-25-gemini25pro",
-      "event_date": "2025-03-25",
-      "source_date": "2025-03-25",
-      "organization": "Google DeepMind",
-      "model": "Gemini 2.5 Pro Experimental",
-      "title": "Представлена Gemini 2.5 Pro",
       "achievement": "Экспериментальная модель с рассуждением.",
       "category": "models",
+      "event_date": "2025-03-25",
       "evidence_status": "official_release",
+      "id": "2025-03-25-gemini25pro",
+      "model": "Gemini 2.5 Pro Experimental",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2025-03-25",
       "sources": [
         "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-model-thinking-updates-march-2025/"
       ],
-      "significance": "B"
+      "title": "Представлена Gemini 2.5 Pro"
     },
     {
-      "id": "2025-05-14-alphaevolve",
-      "event_date": "2025-05-14",
-      "source_date": "2025-05-14",
-      "organization": "Google DeepMind",
-      "model": "AlphaEvolve",
-      "title": "Эволюционный поиск алгоритмов",
       "achievement": "Разработчик сообщил алгоритм умножения комплексных матриц 4×4 за 48 скалярных умножений вместо 49 по рекурсивной схеме Штрассена.",
       "category": "mathematics",
+      "event_date": "2025-05-14",
       "evidence_status": "developer_claim",
+      "id": "2025-05-14-alphaevolve",
+      "model": "AlphaEvolve",
+      "organization": "Google DeepMind",
+      "significance": "A",
+      "source_date": "2025-05-14",
       "sources": [
         "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
       ],
-      "significance": "A"
+      "title": "Эволюционный поиск алгоритмов"
     },
     {
-      "id": "2025-05-22-claude4",
-      "event_date": "2025-05-22",
-      "source_date": "2025-05-22",
-      "organization": "Anthropic",
-      "model": "Claude Opus 4 / Claude Sonnet 4",
-      "title": "Выпуск Claude 4",
       "achievement": "Модели с расширенным рассуждением и инструментами; Claude Code вышел из preview.",
       "category": "models",
+      "event_date": "2025-05-22",
       "evidence_status": "official_release",
+      "id": "2025-05-22-claude4",
+      "model": "Claude Opus 4 / Claude Sonnet 4",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2025-05-22",
       "sources": [
         "https://www.anthropic.com/news/claude-4?s=03"
       ],
-      "significance": "B"
+      "title": "Выпуск Claude 4"
     },
     {
-      "id": "2025-06-25-alphagenome",
-      "event_date": "2025-06-25",
-      "source_date": "2025-06-25",
-      "organization": "Google DeepMind",
-      "model": "AlphaGenome",
-      "title": "Моделирование регуляции генома",
       "achievement": "Модель предсказывает влияние вариантов ДНК на молекулярные свойства; в июне 2025 представлен исследовательский preview, публикация Nature последовала в январе 2026.",
       "category": "biology",
+      "event_date": "2025-06-25",
       "evidence_status": "preliminary",
+      "id": "2025-06-25-alphagenome",
+      "model": "AlphaGenome",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2025-06-25",
       "sources": [
         "https://deepmind.google/blog/alphagenome-ai-for-better-understanding-the-genome/"
       ],
-      "significance": "B"
+      "title": "Моделирование регуляции генома"
     },
     {
-      "id": "2025-07-21-imo2025",
-      "event_date": "2025-07-21",
-      "source_date": "2025-07-21",
-      "organization": "Google DeepMind",
-      "model": "Advanced Gemini Deep Think (research version)",
-      "title": "Золотой уровень IMO 2025",
       "achievement": "35 из 42 баллов, оценка официальными проверяющими IMO по сообщению DeepMind; естественный язык и лимит 4,5 часа. Не та же методика и набор задач, что в 2024.",
       "category": "mathematics",
+      "event_date": "2025-07-21",
       "evidence_status": "developer_claim",
+      "id": "2025-07-21-imo2025",
+      "model": "Advanced Gemini Deep Think (research version)",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2025-07-21",
       "sources": [
         "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
       ],
-      "significance": "B"
+      "title": "Золотой уровень IMO 2025"
     },
     {
-      "id": "2025-08-07-gpt5",
-      "event_date": "2025-08-07",
-      "source_date": "2025-08-07",
-      "organization": "OpenAI",
-      "model": "GPT-5",
-      "title": "Выпуск GPT-5",
       "achievement": "Представлена система, объединяющая быстрые ответы и расширенное рассуждение.",
       "category": "models",
+      "event_date": "2025-08-07",
       "evidence_status": "official_release",
+      "id": "2025-08-07-gpt5",
+      "model": "GPT-5",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2025-08-07",
       "sources": [
         "https://openai.com/index/introducing-gpt-5/?bbpage=1"
       ],
-      "significance": "B"
+      "title": "Выпуск GPT-5"
     },
     {
-      "id": "2026-03-05-gpt54",
-      "event_date": "2026-03-05",
-      "source_date": "2026-03-05",
-      "organization": "OpenAI",
-      "model": "GPT-5.4",
-      "title": "Выпуск GPT-5.4",
       "achievement": "Модель выпущена в ChatGPT, API и Codex.",
       "category": "models",
+      "event_date": "2026-03-05",
       "evidence_status": "official_release",
+      "id": "2026-03-05-gpt54",
+      "model": "GPT-5.4",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2026-03-05",
       "sources": [
         "https://openai.com/index/introducing-gpt-5-4/"
       ],
-      "significance": "B"
+      "title": "Выпуск GPT-5.4"
     },
     {
-      "id": "2026-04-23-gpt55",
-      "event_date": "2026-04-23",
-      "source_date": "2026-04-23",
-      "organization": "OpenAI",
-      "model": "GPT-5.5",
-      "title": "Выпуск GPT-5.5",
       "achievement": "Представлена модель для агентной работы; API стал доступен 24 апреля. Сравнительные оценки опубликованы разработчиком.",
       "category": "models",
+      "event_date": "2026-04-23",
       "evidence_status": "official_release",
+      "id": "2026-04-23-gpt55",
+      "model": "GPT-5.5",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2026-04-23",
       "sources": [
         "https://openai.com/index/introducing-gpt-5-5/"
       ],
-      "significance": "B"
+      "title": "Выпуск GPT-5.5"
     },
     {
-      "id": "2026-11-10-alphaproof-code",
-      "event_date": "2026-11-10",
-      "source_date": "2026-11-10",
-      "organization": "Google DeepMind",
-      "model": "AlphaProof Code",
-      "title": "Формальная верификация программного обеспечения",
       "achievement": "Представлена агентная система формальной верификации с человеческой экспертизой и Lean; не гарантия отсутствия всех ошибок.",
       "category": "programming",
+      "event_date": "2026-11-10",
       "evidence_status": "developer_claim",
+      "id": "2026-11-10-alphaproof-code",
+      "model": "AlphaProof Code",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2026-11-10",
       "sources": [
         "https://deepmind.google/blog/introducing-alphaproof-code/"
       ],
-      "significance": "B"
+      "title": "Формальная верификация программного обеспечения"
     },
     {
-      "id": "2026-11-11-alphagenome2",
-      "event_date": "2026-11-11",
-      "source_date": "2026-11-11",
-      "organization": "Google DeepMind",
-      "model": "AlphaGenome 2",
-      "title": "Представлена AlphaGenome 2",
       "achievement": "Предсказание регуляторных свойств ДНК и влияния вариантов на клетки; исследовательский инструмент, не клиническое подтверждение.",
       "category": "biology",
+      "event_date": "2026-11-11",
       "evidence_status": "official_release",
+      "id": "2026-11-11-alphagenome2",
+      "model": "AlphaGenome 2",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2026-11-11",
       "sources": [
         "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
       ],
-      "significance": "B"
-    }
-  ],
-  "scores": [
-    {
-      "measurement_id": "ag30-alpha",
-      "event_id": "2024-01-17-alphageometry",
-      "measured_date": "",
-      "source_date": "2024-01-17",
-      "organization": "Google DeepMind",
-      "model_version": "AlphaGeometry",
-      "benchmark": "IMO-AG",
-      "benchmark_version": "30 (2000–2022)",
-      "score": "25",
-      "unit": "solved_of_30",
-      "methodology": "30 geometry problems",
-      "conditions": "competition time limits",
-      "source_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/"
-    },
-    {
-      "measurement_id": "ag30-baseline",
-      "event_id": "2024-01-17-alphageometry",
-      "measured_date": "",
-      "source_date": "2024-01-17",
-      "organization": "Google DeepMind",
-      "model_version": "previous best system (not specified in summary)",
-      "benchmark": "IMO-AG",
-      "benchmark_version": "30 (2000–2022)",
-      "score": "10",
-      "unit": "solved_of_30",
-      "methodology": "30 geometry problems",
-      "conditions": "previous best reported by authors",
-      "source_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/"
-    },
-    {
-      "measurement_id": "imo24-score",
-      "event_id": "2024-07-25-imo2024",
-      "measured_date": "",
-      "source_date": "2024-07-25",
-      "organization": "Google DeepMind",
-      "model_version": "AlphaProof + AlphaGeometry 2",
-      "benchmark": "IMO",
-      "benchmark_version": "2024",
-      "score": "28",
-      "unit": "points_of_42",
-      "methodology": "6 competition tasks; expert marking",
-      "conditions": "human formalization; up to 2–3 days computation; not same setup as 2025",
-      "source_url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
-    },
-    {
-      "measurement_id": "imo25-score",
-      "event_id": "2025-07-21-imo2025",
-      "measured_date": "",
-      "source_date": "2025-07-21",
-      "organization": "Google DeepMind",
-      "model_version": "Advanced Gemini Deep Think (research version)",
-      "benchmark": "IMO",
-      "benchmark_version": "2025",
-      "score": "35",
-      "unit": "points_of_42",
-      "methodology": "6 competition tasks; official IMO graders as reported by DeepMind",
-      "conditions": "natural language; 4.5-hour competition time limit; not same task set as 2024",
-      "source_url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
-    },
-    {
-      "measurement_id": "swe35",
-      "event_id": "2025-01-06-sonnet35-swe",
-      "measured_date": "",
-      "source_date": "2025-01-06",
-      "organization": "Anthropic",
-      "model_version": "Claude 3.5 Sonnet (updated October 2024)",
-      "benchmark": "SWE-bench",
-      "benchmark_version": "Verified",
-      "score": "49",
-      "unit": "percent",
-      "methodology": "500-task subset; agent system",
-      "conditions": "Bash and edit tools; exact test date unknown",
-      "source_url": "https://www.anthropic.com/research/swe-bench-sonnet"
-    },
-    {
-      "measurement_id": "swe-opus4",
-      "event_id": "2025-05-22-claude4",
-      "measured_date": "",
-      "source_date": "2025-05-22",
-      "organization": "Anthropic",
-      "model_version": "Claude Opus 4",
-      "benchmark": "SWE-bench",
-      "benchmark_version": "Verified",
-      "score": "72.5",
-      "unit": "percent",
-      "methodology": "500 tasks; simple two-tool scaffold",
-      "conditions": "no extended thinking; standard compute",
-      "source_url": "https://www.anthropic.com/news/claude-4?s=03"
-    },
-    {
-      "measurement_id": "swe-sonnet4",
-      "event_id": "2025-05-22-claude4",
-      "measured_date": "",
-      "source_date": "2025-05-22",
-      "organization": "Anthropic",
-      "model_version": "Claude Sonnet 4",
-      "benchmark": "SWE-bench",
-      "benchmark_version": "Verified",
-      "score": "72.7",
-      "unit": "percent",
-      "methodology": "500 tasks; simple two-tool scaffold",
-      "conditions": "no extended thinking; standard compute",
-      "source_url": "https://www.anthropic.com/news/claude-4?s=03"
-    },
-    {
-      "measurement_id": "metr-sonnet37",
-      "event_id": "2025-03-19-metr-horizon",
-      "measured_date": "",
-      "source_date": "2025-03-19",
-      "organization": "METR",
-      "model_version": "Claude 3.7 Sonnet",
-      "benchmark": "METR task-completion time horizon",
-      "benchmark_version": "March 2025 study",
-      "score": "60",
-      "unit": "minutes_approx",
-      "methodology": "50% fitted success probability; human expert task duration",
-      "conditions": "approximate estimate; not actual continuous agent runtime",
-      "source_url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/"
-    },
-    {
-      "measurement_id": "tb2-gpt54",
-      "event_id": "2026-04-23-gpt55",
-      "measured_date": "",
-      "source_date": "2026-04-23",
-      "organization": "OpenAI",
-      "model_version": "GPT-5.4",
-      "benchmark": "Terminal-Bench",
-      "benchmark_version": "2.0",
-      "score": "75.1",
-      "unit": "percent",
-      "methodology": "comparison table in GPT-5.5 release",
-      "conditions": "exact test date not stated here; developer evaluation",
-      "source_url": "https://openai.com/index/introducing-gpt-5-5/"
-    },
-    {
-      "measurement_id": "tb2-gpt55",
-      "event_id": "2026-04-23-gpt55",
-      "measured_date": "",
-      "source_date": "2026-04-23",
-      "organization": "OpenAI",
-      "model_version": "GPT-5.5",
-      "benchmark": "Terminal-Bench",
-      "benchmark_version": "2.0",
-      "score": "82.7",
-      "unit": "percent",
-      "methodology": "comparison table in GPT-5.5 release",
-      "conditions": "exact test date not stated here; developer evaluation",
-      "source_url": "https://openai.com/index/introducing-gpt-5-5/"
-    },
-    {
-      "measurement_id": "fm13-gpt54",
-      "event_id": "2026-04-23-gpt55",
-      "measured_date": "",
-      "source_date": "2026-04-23",
-      "organization": "OpenAI",
-      "model_version": "GPT-5.4",
-      "benchmark": "FrontierMath",
-      "benchmark_version": "Tier 1–3",
-      "score": "47.6",
-      "unit": "percent",
-      "methodology": "comparison table in GPT-5.5 release",
-      "conditions": "exact test date not stated here; developer evaluation",
-      "source_url": "https://openai.com/index/introducing-gpt-5-5/"
-    },
-    {
-      "measurement_id": "fm13-gpt55",
-      "event_id": "2026-04-23-gpt55",
-      "measured_date": "",
-      "source_date": "2026-04-23",
-      "organization": "OpenAI",
-      "model_version": "GPT-5.5",
-      "benchmark": "FrontierMath",
-      "benchmark_version": "Tier 1–3",
-      "score": "51.7",
-      "unit": "percent",
-      "methodology": "comparison table in GPT-5.5 release",
-      "conditions": "exact test date not stated here; developer evaluation",
-      "source_url": "https://openai.com/index/introducing-gpt-5-5/"
+      "title": "Представлена AlphaGenome 2"
     }
   ],
   "posts": [
     {
-      "slug": "2026-12-10-ai-singularity",
-      "title": "ИИ и сингулярность: 10 декабря",
       "body": "10 декабря 2026\n\n**Математика.** 4 декабря Институт Клэя прокомментировал заявленное доказательство гипотезы Римана, полученное Левентом Альпёге с помощью Claude. Формальное доказательство прошло машинную проверку, но Клэй не объявил задачу закрытой: математическому сообществу ещё предстоит разобраться в доказательстве. [Заявление Клэя](https://www.claymath.org/news/millennium-prize-problems-update/) · [Код Lean](https://github.com/leanprover-community/riemann-hypothesis)\n\n**Разработка ИИ.** 10 декабря TIME вернулся к оценке METR: по оценке METR, с октября 2025 года показатели моделей Anthropic по индексу AECI росли примерно в **1,9 раза быстрее**, чем до октября 2025 года (95%-й доверительный интервал: 1,5–2,8 раза). Это оценка темпа роста по набору тестов, а не всей разработки. По данным METR, ИИ пока ускорял работу прежде всего как помощник исследователей, а не как автономный разработчик следующей модели. [TIME](https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/) · [Отчёт METR от 5 ноября](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)\n\n**Заявление руководителя.** 6 декабря Сэм Альтман сказал, что мы «на пороге сингулярности», и связал это с быстрым прогрессом ИИ в математике и перспективой самосовершенствования. Это его прогноз, не подтверждение того, что ИИ уже сам строит более сильных преемников. [Интервью a16z](https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/)",
       "date": "2026-12-10",
+      "event": "",
       "message": 25,
-      "topic": "science",
-      "event": ""
+      "slug": "2026-12-10-ai-singularity",
+      "title": "ИИ и сингулярность: 10 декабря",
+      "topic": "science"
     },
     {
-      "slug": "2026-12-11-anthropic",
-      "title": "Anthropic: ИИ помогает разрабатывать ИИ. Насколько самостоятельно?",
       "body": "11 декабря 2026\n\nВ отчёте от 10 декабря Anthropic сообщила, что её внутренняя Model 7 пересекла установленный компанией порог автоматизации исследований ИИ. Компания изменила оценку риска катастрофических последствий с «низкого» на «неопределённый».\n\nКлючевой вопрос остаётся открытым: может ли модель без участия человека создать более сильного преемника? Опубликованный отчёт этого не показывает, а часть данных не раскрыта.\n\nВ отдельной работе исследователи Anthropic изучили сценарии ускорения. В 69% рассмотренных сценариев без намеренного замедления их индекс возможностей ИИ к концу 2028 года превышает 300 против примерно 186 сейчас. Это результат моделирования, а не вероятность наступления сингулярности.\n\n[Отчёт Anthropic](https://www.anthropic.com/news/risk-report-updates) · [Технический отчёт](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=3) · [Рабочая статья](https://www.anthropic.com/research/working-papers/2026-04)",
       "date": "2026-12-11",
+      "event": "2026-12-10",
       "message": 26,
-      "topic": "agi",
-      "event": "2026-12-10"
+      "slug": "2026-12-11-anthropic",
+      "title": "Anthropic: ИИ помогает разрабатывать ИИ. Насколько самостоятельно?",
+      "topic": "agi"
+    }
+  ],
+  "scores": [
+    {
+      "benchmark": "IMO-AG",
+      "benchmark_version": "30 (2000–2022)",
+      "conditions": "competition time limits",
+      "event_id": "2024-01-17-alphageometry",
+      "measured_date": "",
+      "measurement_id": "ag30-alpha",
+      "methodology": "30 geometry problems",
+      "model_version": "AlphaGeometry",
+      "organization": "Google DeepMind",
+      "score": "25",
+      "source_date": "2024-01-17",
+      "source_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+      "unit": "solved_of_30"
+    },
+    {
+      "benchmark": "IMO-AG",
+      "benchmark_version": "30 (2000–2022)",
+      "conditions": "previous best reported by authors",
+      "event_id": "2024-01-17-alphageometry",
+      "measured_date": "",
+      "measurement_id": "ag30-baseline",
+      "methodology": "30 geometry problems",
+      "model_version": "previous best system (not specified in summary)",
+      "organization": "Google DeepMind",
+      "score": "10",
+      "source_date": "2024-01-17",
+      "source_url": "https://deepmind.google/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/",
+      "unit": "solved_of_30"
+    },
+    {
+      "benchmark": "IMO",
+      "benchmark_version": "2024",
+      "conditions": "human formalization; up to 2–3 days computation; not same setup as 2025",
+      "event_id": "2024-07-25-imo2024",
+      "measured_date": "",
+      "measurement_id": "imo24-score",
+      "methodology": "6 competition tasks; expert marking",
+      "model_version": "AlphaProof + AlphaGeometry 2",
+      "organization": "Google DeepMind",
+      "score": "28",
+      "source_date": "2024-07-25",
+      "source_url": "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/",
+      "unit": "points_of_42"
+    },
+    {
+      "benchmark": "IMO",
+      "benchmark_version": "2025",
+      "conditions": "natural language; 4.5-hour competition time limit; not same task set as 2024",
+      "event_id": "2025-07-21-imo2025",
+      "measured_date": "",
+      "measurement_id": "imo25-score",
+      "methodology": "6 competition tasks; official IMO graders as reported by DeepMind",
+      "model_version": "Advanced Gemini Deep Think (research version)",
+      "organization": "Google DeepMind",
+      "score": "35",
+      "source_date": "2025-07-21",
+      "source_url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/",
+      "unit": "points_of_42"
+    },
+    {
+      "benchmark": "SWE-bench",
+      "benchmark_version": "Verified",
+      "conditions": "Bash and edit tools; exact test date unknown",
+      "event_id": "2025-01-06-sonnet35-swe",
+      "measured_date": "",
+      "measurement_id": "swe35",
+      "methodology": "500-task subset; agent system",
+      "model_version": "Claude 3.5 Sonnet (updated October 2024)",
+      "organization": "Anthropic",
+      "score": "49",
+      "source_date": "2025-01-06",
+      "source_url": "https://www.anthropic.com/research/swe-bench-sonnet",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "SWE-bench",
+      "benchmark_version": "Verified",
+      "conditions": "no extended thinking; standard compute",
+      "event_id": "2025-05-22-claude4",
+      "measured_date": "",
+      "measurement_id": "swe-opus4",
+      "methodology": "500 tasks; simple two-tool scaffold",
+      "model_version": "Claude Opus 4",
+      "organization": "Anthropic",
+      "score": "72.5",
+      "source_date": "2025-05-22",
+      "source_url": "https://www.anthropic.com/news/claude-4?s=03",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "SWE-bench",
+      "benchmark_version": "Verified",
+      "conditions": "no extended thinking; standard compute",
+      "event_id": "2025-05-22-claude4",
+      "measured_date": "",
+      "measurement_id": "swe-sonnet4",
+      "methodology": "500 tasks; simple two-tool scaffold",
+      "model_version": "Claude Sonnet 4",
+      "organization": "Anthropic",
+      "score": "72.7",
+      "source_date": "2025-05-22",
+      "source_url": "https://www.anthropic.com/news/claude-4?s=03",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "METR task-completion time horizon",
+      "benchmark_version": "March 2025 study",
+      "conditions": "approximate estimate; not actual continuous agent runtime",
+      "event_id": "2025-03-19-metr-horizon",
+      "measured_date": "",
+      "measurement_id": "metr-sonnet37",
+      "methodology": "50% fitted success probability; human expert task duration",
+      "model_version": "Claude 3.7 Sonnet",
+      "organization": "METR",
+      "score": "60",
+      "source_date": "2025-03-19",
+      "source_url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "unit": "minutes_approx"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "2.0",
+      "conditions": "exact test date not stated here; developer evaluation",
+      "event_id": "2026-04-23-gpt55",
+      "measured_date": "",
+      "measurement_id": "tb2-gpt54",
+      "methodology": "comparison table in GPT-5.5 release",
+      "model_version": "GPT-5.4",
+      "organization": "OpenAI",
+      "score": "75.1",
+      "source_date": "2026-04-23",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Terminal-Bench",
+      "benchmark_version": "2.0",
+      "conditions": "exact test date not stated here; developer evaluation",
+      "event_id": "2026-04-23-gpt55",
+      "measured_date": "",
+      "measurement_id": "tb2-gpt55",
+      "methodology": "comparison table in GPT-5.5 release",
+      "model_version": "GPT-5.5",
+      "organization": "OpenAI",
+      "score": "82.7",
+      "source_date": "2026-04-23",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "FrontierMath",
+      "benchmark_version": "Tier 1–3",
+      "conditions": "exact test date not stated here; developer evaluation",
+      "event_id": "2026-04-23-gpt55",
+      "measured_date": "",
+      "measurement_id": "fm13-gpt54",
+      "methodology": "comparison table in GPT-5.5 release",
+      "model_version": "GPT-5.4",
+      "organization": "OpenAI",
+      "score": "47.6",
+      "source_date": "2026-04-23",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "FrontierMath",
+      "benchmark_version": "Tier 1–3",
+      "conditions": "exact test date not stated here; developer evaluation",
+      "event_id": "2026-04-23-gpt55",
+      "measured_date": "",
+      "measurement_id": "fm13-gpt55",
+      "methodology": "comparison table in GPT-5.5 release",
+      "model_version": "GPT-5.5",
+      "organization": "OpenAI",
+      "score": "51.7",
+      "source_date": "2026-04-23",
+      "source_url": "https://openai.com/index/introducing-gpt-5-5/",
+      "unit": "percent"
     }
   ]
 }
