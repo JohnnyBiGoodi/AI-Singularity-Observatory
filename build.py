@@ -4,7 +4,7 @@ from html import escape as esc
 from datetime import date
 from urllib.parse import urlsplit
 from email.utils import formatdate
-import calendar, evolution
+import calendar, evolution, insights
 D=json.load(open('data.json',encoding='utf8'))
 E,S,P=[D[k] for k in ('events','scores','posts')]
 for rows,key in [(E,'id'),(S,'measurement_id'),(P,'slug'),(P,'message'),(P,'body')]:
@@ -30,10 +30,11 @@ P.sort(key=lambda x:x['date'],reverse=True)
 S.sort(key=lambda x:x['source_date'],reverse=True)
 out=Path('docs')
 out.mkdir(exist_ok=True)
+for old in out.glob('article-*.html'):old.unlink()
 shutil.copytree('assets',out/'assets',dirs_exist_ok=True)
 base='https://johnnybigoodi.github.io/AI-Singularity-Observatory/'
 tg='https://t.me/AI1Singularity'
-nav={'index':'Главная','progress':'AI Evolution','news':'Новости','charts':'Бенчмарки','timeline':'Хронология','topics':'Разделы','about':'О проекте'}
+nav={'index':'Главная','progress':'AI Evolution','news':'Новости','articles':'Статьи','charts':'Бенчмарки','timeline':'Хронология','topics':'Разделы','about':'О проекте'}
 topics=dict(models='Нейросети и модели',science='Научные открытия',agents='Программирование и ИИ-агенты',robots='Робототехника',agi='AGI, ASI и сингулярность',reviews='Аналитические обзоры',progress='AI Evolution')
 cats=dict(economics='Экономика',efficiency='Эффективность',models='Модели',biology='Биология',mathematics='Математика',chemistry='Химия',programming='Программирование',agents='Агенты',benchmarks='Тестирование',robotics='Робототехника',agi_asi='AGI и ASI',physics='Физика',medicine='Медицина',ai_research='Исследования ИИ',infrastructure='Инфраструктура и энергетика',society='Общество')
 states=dict(peer_reviewed='Рецензируемая работа',official_release='Официальный выпуск',developer_claim='Заявление разработчика',independent_assessment_reported='Независимая оценка',preliminary='Предварительное исследование',claim='Заявление',forecast='Прогноз',independently_confirmed='Независимое подтверждение',independent_benchmark='Независимый бенчмарк',retracted='Результат отозван')
@@ -45,8 +46,13 @@ def page(key,title,body,desc='',post=None):
  desc=desc or title+' — публикации и данные об эволюции искусственного интеллекта в AI Singularity Observatory.'
  schema={'@context':'https://schema.org','@type':'WebPage','name':title,'url':link}
  if post:schema.update({'@type':'NewsArticle','headline':title,'datePublished':post['date'],'image':base+'assets/social.png','author':{'@type':'Organization','name':'AI Singularity Observatory'}})
- menu='<nav>'+''.join(f'<a class="{"active" if key==k else ""}" href="{k}.html">{v}</a>' for k,v in nav.items())+f'<a href="{tg}">Telegram ↗</a></nav>'
- (out/(key+'.html')).write_text(f'''<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · AI Singularity Observatory</title><meta name="description" content="{desc}"><link rel="canonical" href="{link}"><link rel="alternate" type="application/rss+xml" href="rss.xml"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{link}"><meta property="og:type" content="{'article' if post else 'website'}"><meta property="og:image" content="{base}assets/social.png"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><script type="application/ld+json">{json.dumps(schema)}</script><script defer src="assets/site.js"></script><body><header><a href="index.html"><img src="assets/logo.svg" alt="AI Singularity Observatory"></a>{menu}<details><summary>Меню</summary>{menu}</details></header><main>{'' if post or key=='index' else '<h1>'+title+'</h1>'}{body}</main><footer><small>AI SINGULARITY / OBSERVATORY</small><a href="about.html">Методология</a><a href="rss.xml">RSS</a><a href="{tg}">Подписаться в Telegram ↗</a></footer></body></html>''',encoding='utf8')
+ image=base+'assets/social.png'
+ if post and 'insight' in post:
+  a=post['insight']
+  image=base+a.get('image','assets/social.png')
+  schema.update({'@type':'Article','headline':a['title'],'name':a['title'],'description':a['description'],'dateModified':a['updated_at'],'image':image,'inLanguage':a['language'],'articleSection':a['category']})
+ menu='<nav>' +''.join(f'<a class="{"active" if key==k or (key.startswith('article-') and k=='articles') else ""}" href="{k}.html">{v}</a>' for k,v in nav.items())+f'<a href="{tg}">Telegram ↗</a></nav>'
+ (out/(key+'.html')).write_text(f'''<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · AI Singularity Observatory</title><meta name="description" content="{desc}"><link rel="canonical" href="{link}"><link rel="alternate" type="application/rss+xml" href="rss.xml"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{link}"><meta property="og:type" content="{'article' if post else 'website'}"><meta property="og:image" content="{image}"><link rel="alternate" title="Insights" type="application/rss+xml" href="articles.xml"><link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="assets/style.css"><script type="application/ld+json">{json.dumps(schema).replace('<',chr(92)+'u003c')}</script><script defer src="assets/site.js"></script><body><header><a href="index.html"><img src="assets/logo.svg" alt="AI Singularity Observatory"></a>{menu}<details><summary>Меню</summary>{menu}</details></header><main>{'' if post or key=='index' else '<h1>'+title+'</h1>'}{body}</main><footer><small>AI SINGULARITY / OBSERVATORY</small><a href="about.html">Методология</a><a href="rss.xml">RSS</a><a href="{tg}">Подписаться в Telegram ↗</a></footer></body></html>''',encoding='utf8')
 def attrs(**kw):return ' '.join(f'data-{k}="{v}"' for k,v in kw.items())
 def listing(items,filters={},dates=False):
  if not items:return '<p>Проверенных материалов в разделе пока нет.</p>'
@@ -130,6 +136,7 @@ for k,(label,lead,mode) in evolution.AREAS.items():
  page(k,label,extra,lead)
 page('about','О проекте и методология','''<div class="read"><em>Observe. Measure. Understand.</em><h2>Наблюдать. Измерять. Понимать.</h2><p>Мы собираем историю развития ИИ с 2022 года. В хронику попадают записи с проверенными источниками. Статус указывает, кто оценивал результат. Рецензирование статьи само по себе не означает независимого воспроизведения. Прогнозы остаются мнением авторов.</p><p>В новостях дата относится к публикации в канале. На диаграммах одна запись соответствует одному измерению. Пропуски не заполняются. Общего показателя приближения к AGI мы не рассчитываем.</p><img width="130" src="assets/mark.svg" alt="Орбитальный Монолит"><h2>Орбитальный Монолит</h2><p>Окружность и орбита напоминают о формах природы. Прямые грани Монолита символизируют работу разума. Пропорции 1 ∶ 4 ∶ 9 соответствуют квадратам первых трёх натуральных чисел. Золотая точка отмечает открытие на фоне неизвестности.</p></div>''')
 page('index','Обсерватория искусственного интеллекта',f'''<div class="hero"><em>AI Singularity Observatory</em><h1>Наблюдая за<br>эволюцией<br>интеллекта</h1><p>Наблюдать. Измерять. Понимать.</p><a class="cta" href="timeline.html">Изучить хронологию →</a> <a href="{tg}">Подписаться в Telegram ↗</a></div><div class="stats"><span><b>{len(E)}</b> событий</span><span><b>{len(S)}</b> измерений</span><span><b>{len(set(map(test,S)))}</b> версий тестов</span><span><b>2022</b> начало архива</span></div><div class="row"><h2><a href="progress.html">AI Evolution ↗</a></h2><small>Сравнение моделей · Горизонт задач · Цена и время</small></div><div class="cols"><div><div class="row"><h2>Последние новости</h2><a href="news.html">Все новости →</a></div>'''+''.join(map(card,P[:3]))+'''</div><div><div class="row"><h2>Результаты тестов</h2><a href="charts.html">Все данные →</a></div>'''+''.join(map(bar,[x for x in S if x["unit"]=="percent"][:4]))+'</div></div><h2>Ключевые события</h2><div class="grid">'+''.join(event(x) for x in E if x['significance']=='A')+'</div><h2>Аналитика</h2>'+review+'<h2>Разделы</h2>'+links)
+insights.build(out,base,page,listing,md,url,tg)
 (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+base+'sitemap.xml\n')
 (out/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+base+('' if k=='index' else k+'.html')+'</loc></url>' for k in pages)+'</urlset>')
 (out/'rss.xml').write_text(f'<rss version="2.0"><channel><title>AI Singularity Observatory</title><link>{base}</link><description>Новости ИИ</description>'+''.join(f"""<item><title>{x['title']}</title><link>{base}{x['slug']}.html</link><guid>{base}{x['slug']}.html</guid><pubDate>{formatdate(calendar.timegm(date.fromisoformat(x['date']).timetuple()),usegmt=True)}</pubDate></item>""" for x in P)+'</channel></rss>',encoding='utf8')

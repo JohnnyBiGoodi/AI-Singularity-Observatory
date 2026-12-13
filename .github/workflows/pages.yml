@@ -2,7 +2,7 @@ name: Observatory
 on:
   push:
     branches: [main]
-    paths: ['assets/**', 'evolution.py', 'data.json', 'build.py', 'test.py', '.github/workflows/pages.yml']
+    paths: ['assets/**', 'articles/**', 'insights.py', 'evolution.py', 'data.json', 'build.py', 'test.py', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
