@@ -762,7 +762,7 @@
     {
       "achievement": "METR, отчёт Q4, раздел 3.C.1, рис. 10–11: оценка удвоения горизонта 3,61 месяца (95% ДИ 2,08–4,94) на совмещённых задачах TH1.1 и TH2; на отдельно выделенных проверяемых задачах TH2 — 1,65 месяца (95% ДИ 0,79–3,99).",
       "category": "ai_research",
-      "event_date": null,
+      "event_date": "2026-11-20",
       "evidence_status": "independent_assessment_reported",
       "id": "2026-11-20-metr-th2-capability",
       "model": null,
@@ -772,7 +772,7 @@
       "sources": [
         "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
       ],
-      "title": "Оценка темпа изменения горизонта задач TH1.1 и TH2"
+      "title": "Публикация отчёта METR о горизонтах TH1.1 и TH2"
     }
   ],
   "posts": [
