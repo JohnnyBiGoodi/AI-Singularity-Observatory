@@ -723,6 +723,56 @@
         "https://metr.org/blog/2026-01-29-time-horizon-1-1/"
       ],
       "title": "Пересмотр горизонта автономных задач"
+    },
+    {
+      "achievement": "OpenAI выложила 12 модельных рукописей, включая заявленные доказательства расширенной гипотезы Римана, abc-гипотезы и гипотезы Шанюэля. В аудите Эндрю Сазерленда (MIT) для семейства 384 прошли все выполненные проверки Lean 4.34.1, а у классической и эффективной abc-гипотез все проверки отчёта прошли (три из четырёх задач семейства 383 прошли всё; отдельная задача не прошла сверку). Проверки семейства 382 на момент отчёта ещё шли. Проверка целевых Lean-формулировок не равна экспертному признанию всех утверждений рукописей. Институт Клэя сохраняет статус Active.",
+      "category": "mathematics",
+      "event_date": "2026-12-12",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-12-openai-number-theory",
+      "model": "Неназванная внутренняя модель OpenAI",
+      "organization": "OpenAI",
+      "significance": "A",
+      "source_date": "2026-12-12",
+      "sources": [
+        "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+        "https://github.com/openai/math",
+        "https://math.mit.edu/~drew/erh/",
+        "https://math.mit.edu/~drew/abc/",
+        "https://math.mit.edu/~drew/schanuel/",
+        "https://www.claymath.org/millennium/riemann-hypothesis/"
+      ],
+      "title": "Двенадцать рукописей OpenAI по теории чисел и первые независимые проверки Lean"
+    },
+    {
+      "achievement": "MathArena добавил GPT-6.3 Astra (max): оценка 97,7% ±2,2 п.п., место 1, стоимость $9,29 ±$1,03 на задачу за один прогон. GPT-6.2 Astra (max): 86,4% ±2,6 п.п., место 2, $5,44 ±$0,71. Оценка объединяет наблюдаемые и восстановленные двухпараметрической IRT оценки. Для стоимости не учитываются Euler-соревнования; пропуски моделируются отдельно.",
+      "category": "benchmarks",
+      "event_date": "2026-12-12",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-12-matharena-gpt63-astra",
+      "model": "GPT-6.3 Astra (max)",
+      "organization": "MathArena",
+      "significance": "B",
+      "source_date": "2026-12-12",
+      "sources": [
+        "https://matharena.ai/"
+      ],
+      "title": "Новый лидер сводного математического рейтинга MathArena"
+    },
+    {
+      "achievement": "METR, отчёт Q4, раздел 3.C.1, рис. 10–11: оценка удвоения горизонта 3,61 месяца (95% ДИ 2,08–4,94) на совмещённых задачах TH1.1 и TH2; на отдельно выделенных проверяемых задачах TH2 — 1,65 месяца (95% ДИ 0,79–3,99).",
+      "category": "ai_research",
+      "event_date": null,
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-11-20-metr-th2-capability",
+      "model": null,
+      "organization": "METR",
+      "significance": "B",
+      "source_date": "2026-11-20",
+      "sources": [
+        "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
+      ],
+      "title": "Оценка темпа изменения горизонта задач TH1.1 и TH2"
     }
   ],
   "posts": [
@@ -2151,6 +2201,82 @@
       "source_type": "developer_research",
       "source_url": "https://arxiv.org/html/2412.19437v1",
       "unit": "k_tokens"
+    },
+    {
+      "benchmark": "MathArena overall expected performance",
+      "benchmark_version": "Overall, 2026-12-13 snapshot",
+      "conditions": "Max; non-deprecated questions; four runs per problem in underlying evaluation; dates of test runs not stated",
+      "direction": "higher",
+      "event_id": "2026-12-12-matharena-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "matharena-overall-20261213-gpt63-score",
+      "methodology": "Equal-weight observed means + two-parameter IRT on missing results",
+      "model_version": "GPT-6.3 Astra (max)",
+      "observed_date": "2026-12-13",
+      "organization": "MathArena",
+      "rank": "1",
+      "score": "97.7",
+      "source_date": "2026-12-12",
+      "source_type": "independent_research",
+      "source_url": "https://matharena.ai/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "MathArena overall expected cost",
+      "benchmark_version": "Overall, 2026-12-13 snapshot",
+      "conditions": "Max; non-deprecated non-Euler competitions; dates of test runs not stated",
+      "direction": "lower",
+      "event_id": "2026-12-12-matharena-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "matharena-overall-20261213-gpt63-cost",
+      "methodology": "Weighted per-problem single-run cost; missing observations estimated by log-cost regression",
+      "model_version": "GPT-6.3 Astra (max)",
+      "observed_date": "2026-12-13",
+      "organization": "MathArena",
+      "rank": "",
+      "score": "9.29",
+      "source_date": "2026-12-12",
+      "source_type": "independent_research",
+      "source_url": "https://matharena.ai/",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "MathArena overall expected performance",
+      "benchmark_version": "Overall, 2026-12-13 snapshot",
+      "conditions": "Max; non-deprecated questions; four runs per problem in underlying evaluation; dates of test runs not stated",
+      "direction": "higher",
+      "event_id": "2026-12-12-matharena-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "matharena-overall-20261213-gpt62-score",
+      "methodology": "Equal-weight observed means + two-parameter IRT on missing results",
+      "model_version": "GPT-6.2 Astra (max)",
+      "observed_date": "2026-12-13",
+      "organization": "MathArena",
+      "rank": "2",
+      "score": "86.4",
+      "source_date": "2026-12-12",
+      "source_type": "independent_research",
+      "source_url": "https://matharena.ai/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "MathArena overall expected cost",
+      "benchmark_version": "Overall, 2026-12-13 snapshot",
+      "conditions": "Max; non-deprecated non-Euler competitions; dates of test runs not stated",
+      "direction": "lower",
+      "event_id": "2026-12-12-matharena-gpt63-astra",
+      "measured_date": "",
+      "measurement_id": "matharena-overall-20261213-gpt62-cost",
+      "methodology": "Weighted per-problem single-run cost; missing observations estimated by log-cost regression",
+      "model_version": "GPT-6.2 Astra (max)",
+      "observed_date": "2026-12-13",
+      "organization": "MathArena",
+      "rank": "",
+      "score": "5.44",
+      "source_date": "2026-12-12",
+      "source_type": "independent_research",
+      "source_url": "https://matharena.ai/",
+      "unit": "usd_per_task"
     }
   ]
 }
