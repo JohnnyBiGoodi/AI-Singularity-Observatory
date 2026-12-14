@@ -773,6 +773,71 @@
         "https://metr.org/blog/2026-11-20-q4-2026-capability-update/"
       ],
       "title": "Публикация отчёта METR о горизонтах TH1.1 и TH2"
+    },
+    {
+      "achievement": "Исследовательская сессия 12–13 декабря; автор проекта утверждал формальные формулировки, код писали и проверяли агенты Codex и Claude. Для квадратной решётки с независимыми одинаково распределёнными весами, экспоненциальным моментом и ограничением на массу минимального веса заявлены двусторонний масштаб n¹⁄³ и положительная кривизна. Четыре основных утверждения прошли сборку и повторную проверку ядром Lean по отчёту проекта.",
+      "category": "mathematics",
+      "event_date": "2026-12-13",
+      "evidence_status": "preliminary",
+      "id": "2026-12-13-armstrong-fpp-astra",
+      "model": "GPT-6.3 Astra",
+      "organization": "Проект Скотта Армстронга",
+      "significance": "B",
+      "source_date": "2026-12-13",
+      "sources": [
+        "https://github.com/scottnarmstrong/FPP-fluctuations",
+        "https://github.com/scottnarmstrong/FPP-fluctuations/blob/main/transcript/README.md"
+      ],
+      "title": "Флуктуации и кривизна для плоской перколяции первого прохождения"
+    },
+    {
+      "achievement": "Препринт сообщает о проверке существования аналитического продолжения дзета-функции и эквивалентности учебниковой формулировке для числовых полей в базовой вселенной типов Lean. Текст сгенерирован преимущественно ИИ и частично проверен автором.",
+      "category": "mathematics",
+      "event_date": "2026-12-13",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-13-eto-erh-statement",
+      "model": null,
+      "organization": "Токухиро Это",
+      "significance": "B",
+      "source_date": "2026-12-13",
+      "sources": [
+        "https://hexagonmath.org/2612.01637v1",
+        "https://hexagonmath.org/pdf/2612.01637v1",
+        "https://math.mit.edu/~drew/erh/",
+        "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+      ],
+      "title": "Проверка соответствия формулировки расширенной гипотезы Римана в Lean"
+    },
+    {
+      "achievement": "На 29 задачах по два прогона каждого агента. Claude Fable 5.2 (max) в Claude Code достиг заданного экспертами порога 2 раза из 58 (3,4% pass@1); GPT-6.2 Astra (max) в Codex — 1 раз из 58 (1,7%). Медиана прогона 10,0 и 11,1 часа соответственно. Отчёт авторов теста, не независимое воспроизведение.",
+      "category": "agents",
+      "event_date": "2026-12-10",
+      "evidence_status": "preliminary",
+      "id": "2026-12-10-mini-frontier-lab-preprint",
+      "model": null,
+      "organization": "Meta и соавторы",
+      "significance": "B",
+      "source_date": "2026-12-10",
+      "sources": [
+        "https://arxiv.org/abs/2612.17333",
+        "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf#page=1"
+      ],
+      "title": "Препринт Mini-Frontier-Lab об автоматизации разработки моделей"
+    },
+    {
+      "achievement": "Модель MoE: 72,6 млрд параметров всего и 4,1 млрд активных на токен. Предобучение на 14 трлн токенов за 17,8 дня на 3072 TPU v4; постобучение ещё шло.",
+      "category": "models",
+      "event_date": "2026-12-10",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-10-ai2-next-olmo-pretraining",
+      "model": "Следующий Olmo (без номера версии)",
+      "organization": "Ai2",
+      "significance": "B",
+      "source_date": "2026-12-10",
+      "sources": [
+        "https://allenai.org/blog/google-cloud-neurips"
+      ],
+      "title": "Ai2 сообщила о предварительном обучении следующего Olmo на TPU"
     }
   ],
   "posts": [
@@ -2299,6 +2364,120 @@
       "source_type": "independent_research",
       "source_url": "https://matharena.ai/",
       "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Mini-Frontier-Lab frontier-rate",
+      "benchmark_version": "arXiv v1; Table 2",
+      "conditions": "Claude Code; 2/58",
+      "direction": "higher",
+      "event_id": "2026-12-10-mini-frontier-lab-preprint",
+      "measured_date": "",
+      "measurement_id": "mfl-v1-fable52-frontier-rate",
+      "methodology": "29 задач; 2 прогона на задачу; 8 GPU; лучшие доступные режимы",
+      "model_version": "Claude Fable 5.2 (max)",
+      "observed_date": "2026-12-14",
+      "organization": "Meta и соавторы",
+      "rank": "1",
+      "score": "3.4",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf#page=1",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Mini-Frontier-Lab median-runtime",
+      "benchmark_version": "arXiv v1; Table 2",
+      "conditions": "Claude Code; 2/58",
+      "direction": "lower",
+      "event_id": "2026-12-10-mini-frontier-lab-preprint",
+      "measured_date": "",
+      "measurement_id": "mfl-v1-fable52-median-runtime",
+      "methodology": "29 задач; 2 прогона на задачу; 8 GPU; лучшие доступные режимы",
+      "model_version": "Claude Fable 5.2 (max)",
+      "observed_date": "2026-12-14",
+      "organization": "Meta и соавторы",
+      "rank": "",
+      "score": "36000",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf#page=1",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "Mini-Frontier-Lab frontier-rate",
+      "benchmark_version": "arXiv v1; Table 2",
+      "conditions": "Codex; 1/58",
+      "direction": "higher",
+      "event_id": "2026-12-10-mini-frontier-lab-preprint",
+      "measured_date": "",
+      "measurement_id": "mfl-v1-gpt62-frontier-rate",
+      "methodology": "29 задач; 2 прогона на задачу; 8 GPU; лучшие доступные режимы",
+      "model_version": "GPT-6.2 Astra (max)",
+      "observed_date": "2026-12-14",
+      "organization": "Meta и соавторы",
+      "rank": "2",
+      "score": "1.7",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf#page=1",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Mini-Frontier-Lab median-runtime",
+      "benchmark_version": "arXiv v1; Table 2",
+      "conditions": "Codex; 1/58",
+      "direction": "lower",
+      "event_id": "2026-12-10-mini-frontier-lab-preprint",
+      "measured_date": "",
+      "measurement_id": "mfl-v1-gpt62-median-runtime",
+      "methodology": "29 задач; 2 прогона на задачу; 8 GPU; лучшие доступные режимы",
+      "model_version": "GPT-6.2 Astra (max)",
+      "observed_date": "2026-12-14",
+      "organization": "Meta и соавторы",
+      "rank": "",
+      "score": "39960",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://mini-frontier-lab.ai/paper/mini-frontier-lab.pdf#page=1",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "Параметры MoE (total)",
+      "benchmark_version": "предварительное сообщение",
+      "conditions": "Общие",
+      "direction": "",
+      "event_id": "2026-12-10-ai2-next-olmo-pretraining",
+      "measured_date": "",
+      "measurement_id": "ai2-next-olmo-20261210-params-total",
+      "methodology": "Заявление Ai2",
+      "model_version": "Следующий Olmo (без номера версии)",
+      "observed_date": "2026-12-14",
+      "organization": "Ai2",
+      "rank": "",
+      "score": "72.6",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://allenai.org/blog/google-cloud-neurips",
+      "unit": "billion"
+    },
+    {
+      "benchmark": "Параметры MoE (active)",
+      "benchmark_version": "предварительное сообщение",
+      "conditions": "Активные на токен",
+      "direction": "",
+      "event_id": "2026-12-10-ai2-next-olmo-pretraining",
+      "measured_date": "",
+      "measurement_id": "ai2-next-olmo-20261210-params-active",
+      "methodology": "Заявление Ai2",
+      "model_version": "Следующий Olmo (без номера версии)",
+      "observed_date": "2026-12-14",
+      "organization": "Ai2",
+      "rank": "",
+      "score": "4.1",
+      "source_date": "2026-12-10",
+      "source_type": "developer_research",
+      "source_url": "https://allenai.org/blog/google-cloud-neurips",
+      "unit": "billion"
     }
   ]
 }
