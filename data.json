@@ -1075,6 +1075,24 @@
       "slug": "2026-12-15-vaught-counterexample",
       "title": "Для гипотезы Воота предложили короткий контрпример в логике первого порядка",
       "topic": "science"
+    },
+    {
+      "body": "16 декабря 2026\n\n15 декабря математик Эндрю Сазерленд из MIT сообщил, что все четыре формальные задачи из пакета OpenAI по abc-гипотезе прошли его проверки, включая Comparator. 12 декабря одна из них, о четырёхчленном исключении, не прошла именно сравнение формулировки с решением. Проверка классической abc прошла уже тогда.\n\nOpenAI исправила вспомогательное определение в файле формулировки; сами доказательства не изменились. Сазерленд повторил проверки с нуля на Lean 4.34.1. Это устраняет конкретное расхождение, отмеченное в первом отчёте, но не означает, что проверены все утверждения рукописей, включая результаты о гипотезах Войты и Зильбера–Пинка.\n\n[Отчёт Сазерленда](https://math.mit.edu/~drew/abc/) · [Что входит в пакет OpenAI](https://github.com/openai/math/blob/main/lean/docs/383.md)\n\n#Mathematics #Research",
+      "date": "2026-12-16",
+      "event": "2026-12-15",
+      "message": 42,
+      "slug": "2026-12-16-abc-lean-recheck",
+      "title": "Повторная проверка Lean для abc: теперь прошли все четыре задачи",
+      "topic": "science"
+    },
+    {
+      "body": "16 декабря 2026\n\nВ отчёте от 15 декабря Anthropic сравнила август и октябрь: на её основной внутренней платформе число одновременно работающих агентов выросло примерно с 30 до 43 тысяч. Осенью в компании было около 5,3 тысячи сотрудников. Это число запущенных агентов, а не эквивалент рабочих мест.\n\nС марта по октябрь доля токенов, потраченных на задачи, которые, по оценке Claude Sonnet 5.5, заняли бы у человека не меньше рабочей недели, выросла примерно с 4% до 70%. Это оценка сложности в пересчёте на человеческое время, а не фактическая длительность работы агента. Некоторые сессии проходили под руководством людей.\n\nОтчёт показывает, что команды агентов уже используются в повседневной исследовательской и инженерной работе. Но он не позволяет отделить их вклад в ускорение исследований от изменений моделей, инструментов и состава команд.\n\n[Отчёт Anthropic](https://www.anthropic.com/institute/scaling-agents)\n\n#AIAgents #Research",
+      "date": "2026-12-16",
+      "event": "2026-12-15",
+      "message": 43,
+      "slug": "2026-12-16-anthropic-agent-teams",
+      "title": "Anthropic: на внутренней платформе одновременно работали около 43 тысяч ИИ-агентов",
+      "topic": "agents"
     }
   ],
   "scores": [
@@ -2756,82 +2774,6 @@
       "source_type": "developer_research",
       "source_url": "https://www.anthropic.com/institute/scaling-agents",
       "unit": "percent"
-    },
-    {
-      "benchmark": "OpenPhysics-Bench Full 50",
-      "benchmark_version": "13 Dec 2026 snapshot",
-      "conditions": "Codex CLI 0.177.3 persistent; один запуск на задачу; лимит 6 ч; 8 CPU; снимок 2026-12-13",
-      "direction": "higher",
-      "event_id": "2026-12-13-openphysics-snapshot",
-      "measured_date": "",
-      "measurement_id": "openphysics-20261213-full50-gpt63",
-      "methodology": "Средний балл от 0 до 100 по задачам набора; не процент успехов",
-      "model_version": "GPT-6.3 Astra",
-      "observed_date": "2026-12-16",
-      "organization": "OpenRSI Foundation",
-      "rank": "1",
-      "score": "54.5",
-      "source_date": "2026-12-13",
-      "source_type": "independent_research",
-      "source_url": "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026",
-      "unit": "points"
-    },
-    {
-      "benchmark": "OpenPhysics-Bench Lite 20",
-      "benchmark_version": "13 Dec 2026 snapshot",
-      "conditions": "Codex CLI 0.177.3 persistent; один запуск на задачу; лимит 6 ч; 8 CPU; снимок 2026-12-13",
-      "direction": "higher",
-      "event_id": "2026-12-13-openphysics-snapshot",
-      "measured_date": "",
-      "measurement_id": "openphysics-20261213-lite20-gpt63",
-      "methodology": "Средний балл от 0 до 100 по задачам набора; не процент успехов",
-      "model_version": "GPT-6.3 Astra",
-      "observed_date": "2026-12-16",
-      "organization": "OpenRSI Foundation",
-      "rank": "",
-      "score": "64.8",
-      "source_date": "2026-12-13",
-      "source_type": "independent_research",
-      "source_url": "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026",
-      "unit": "points"
-    },
-    {
-      "benchmark": "OpenPhysics-Bench Full 50",
-      "benchmark_version": "13 Dec 2026 snapshot",
-      "conditions": "Codex CLI max; один запуск на задачу; лимит 6 ч; 8 CPU; снимок 2026-12-13",
-      "direction": "higher",
-      "event_id": "2026-12-13-openphysics-snapshot",
-      "measured_date": "",
-      "measurement_id": "openphysics-20261213-full50-gpt62",
-      "methodology": "Средний балл от 0 до 100 по задачам набора; не процент успехов",
-      "model_version": "GPT-6.2 Astra",
-      "observed_date": "2026-12-16",
-      "organization": "OpenRSI Foundation",
-      "rank": "2",
-      "score": "50.9",
-      "source_date": "2026-12-13",
-      "source_type": "independent_research",
-      "source_url": "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026",
-      "unit": "points"
-    },
-    {
-      "benchmark": "OpenPhysics-Bench Lite 20",
-      "benchmark_version": "13 Dec 2026 snapshot",
-      "conditions": "Codex CLI max; один запуск на задачу; лимит 6 ч; 8 CPU; снимок 2026-12-13",
-      "direction": "higher",
-      "event_id": "2026-12-13-openphysics-snapshot",
-      "measured_date": "",
-      "measurement_id": "openphysics-20261213-lite20-gpt62",
-      "methodology": "Средний балл от 0 до 100 по задачам набора; не процент успехов",
-      "model_version": "GPT-6.2 Astra",
-      "observed_date": "2026-12-16",
-      "organization": "OpenRSI Foundation",
-      "rank": "",
-      "score": "63.2",
-      "source_date": "2026-12-13",
-      "source_type": "independent_research",
-      "source_url": "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026",
-      "unit": "points"
     }
   ]
 }
