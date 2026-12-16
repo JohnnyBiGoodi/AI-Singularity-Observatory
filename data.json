@@ -898,6 +898,83 @@
         "https://arxiv.org/html/2612.17947v1"
       ],
       "title": "Заявлен контрпример к двусторонней гипотезе Джекобсона"
+    },
+    {
+      "achievement": "Около 43 тыс. одновременно работающих агентов в октябре против 30 тыс. в августе; около 5,3 тыс. сотрудников осенью. Доля выходных токенов на задачи с оценочной человеческой длительностью не менее недели выросла примерно с 4% до 70% между мартом и октябрём. Оценщик Claude Sonnet 5.5, около 20 тыс. сессий в месяц.",
+      "category": "agents",
+      "event_date": "2026-12-15",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-15-anthropic-agent-teams",
+      "model": null,
+      "organization": "Anthropic Institute",
+      "significance": "B",
+      "source_date": "2026-12-15",
+      "sources": [
+        "https://www.anthropic.com/institute/scaling-agents"
+      ],
+      "title": "Наблюдения Anthropic о масштабировании команд агентов"
+    },
+    {
+      "achievement": "Независимый повторный запуск на d8a83e95f278, Lean 4.34.1. Все четыре задачи, включая MinimalFourTermException, прошли Comparator и прочие проверки. Изменён только файл формулировки вспомогательного экземпляра; доказательства прежние.",
+      "category": "mathematics",
+      "event_date": "2026-12-15",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-15-openai-abc-recheck",
+      "model": null,
+      "organization": "Эндрю Сазерленд (MIT) и OpenAI",
+      "significance": "B",
+      "source_date": "2026-12-15",
+      "sources": [
+        "https://math.mit.edu/~drew/abc/",
+        "https://github.com/openai/math/blob/main/lean/docs/383.md"
+      ],
+      "title": "Все четыре задачи abc-пакета OpenAI прошли повторную проверку"
+    },
+    {
+      "achievement": "Рукопись датирована 14 декабря, опубликована 15 декабря. Заявляется общий простой делитель у оснований a,b,c при a^x+b^y=c^z, положительных целых основаниях и x,y,z≥3. Формализация даёт также теорему Ферма; доказательство Lean отличается от рукописного. Независимая проверка не установлена.",
+      "category": "mathematics",
+      "event_date": "2026-12-15",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-15-openai-beal",
+      "model": "Неназванная внутренняя модель OpenAI",
+      "organization": "OpenAI",
+      "significance": "B",
+      "source_date": "2026-12-15",
+      "sources": [
+        "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
+        "https://github.com/openai/math/blob/main/lean/docs/385.md"
+      ],
+      "title": "Рукопись по гипотезе Била и формализация в Lean"
+    },
+    {
+      "achievement": "20 конфигураций и 1200 запусков в препринте: хотя бы одна конфигурация превзошла контрольный результат в 30 из 41 открытой задачи; 12 достигли заранее заданной цели. Авторы сообщили о сертификации существования шести орбит задачи трёх тел интервальными вычислениями. Заявка 11 декабря, публичный выпуск arXiv 14 декабря.",
+      "category": "physics",
+      "event_date": "2026-12-14",
+      "evidence_status": "preliminary",
+      "id": "2026-12-14-openphysics-bench",
+      "model": null,
+      "organization": "Авторы OpenPhysics-Bench",
+      "significance": "B",
+      "source_date": "2026-12-11",
+      "sources": [
+        "https://arxiv.org/html/2612.18501v1"
+      ],
+      "title": "OpenPhysics-Bench: оценка прогресса ИИ на открытых задачах физики"
+    },
+    {
+      "achievement": "На Full 50: GPT-6.3 Astra с Codex CLI 0.177.3 persistent — 54,5 балла, №1; GPT-6.2 Astra с Codex CLI max — 50,9 балла, №2. Поднабор Lite 20 — 64,8 и 63,2 балла соответственно. Один запуск на задачу для каждой конфигурации.",
+      "category": "benchmarks",
+      "event_date": "2026-12-13",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-13-openphysics-snapshot",
+      "model": "GPT-6.3 Astra; GPT-6.2 Astra",
+      "organization": "Авторы OpenPhysics-Bench",
+      "significance": "B",
+      "source_date": "2026-12-13",
+      "sources": [
+        "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026"
+      ],
+      "title": "Снимок OpenPhysics-Bench от 13 декабря"
     }
   ],
   "posts": [
