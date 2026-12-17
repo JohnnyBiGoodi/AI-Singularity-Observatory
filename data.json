@@ -931,10 +931,10 @@
       "title": "Все четыре задачи abc-пакета OpenAI прошли повторную проверку"
     },
     {
-      "achievement": "Рукопись датирована 14 декабря, опубликована 15 декабря. Заявляется общий простой делитель у оснований a,b,c при a^x+b^y=c^z, положительных целых основаниях и x,y,z≥3. Формализация даёт также теорему Ферма; доказательство Lean отличается от рукописного. Независимая проверка не установлена.",
+      "achievement": "Рукопись датирована 14 декабря, опубликована 15 декабря. Заявляется общий простой делитель у оснований a,b,c при a^x+b^y=c^z, положительных целых основаниях и x,y,z≥3. Формализация даёт также теорему Ферма; доказательство Lean отличается от рукописного. 15 декабря Эндрю Сазерленд (MIT) сообщил о независимой проверке формального доказательства: leanchecker и lean4lean приняли по 925 из 925 модулей; текст формулировки и её определений совпал с Formal Conjectures.",
       "category": "mathematics",
       "event_date": "2026-12-15",
-      "evidence_status": "developer_claim",
+      "evidence_status": "independent_assessment_reported",
       "id": "2026-12-15-openai-beal",
       "model": "Неназванная внутренняя модель OpenAI",
       "organization": "OpenAI",
@@ -942,7 +942,8 @@
       "source_date": "2026-12-15",
       "sources": [
         "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/README.md",
-        "https://github.com/openai/math/blob/main/lean/docs/385.md"
+        "https://github.com/openai/math/blob/main/lean/docs/385.md",
+        "https://math.mit.edu/~drew/beal/"
       ],
       "title": "Рукопись по гипотезе Била и формализация в Lean"
     },
