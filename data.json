@@ -976,6 +976,53 @@
         "https://github.com/OpenRSI-Foundation/openphysics-bench#leaderboard-top-13-of-21-13-december-2026"
       ],
       "title": "Снимок OpenPhysics-Bench от 13 декабря"
+    },
+    {
+      "achievement": "68 задач; GPT-6.2 Astra при одинаковом учётном бюджете: 32 взаимодействующих агента 25%, один длительный запуск 21%, 32 независимые попытки около 15%. Медиана длительных траекторий в эксперименте — 21 день; шесть решений без прежней публикации проверены Lean.",
+      "category": "benchmarks",
+      "event_date": "2026-12-16",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-16-epoch-erdos-agent-scaling",
+      "model": "GPT-6 Astra; GPT-6.2 Astra",
+      "organization": "Epoch AI",
+      "significance": "B",
+      "source_date": "2026-12-16",
+      "sources": [
+        "https://epoch.ai/publications/inference-scaling-research-mathematics"
+      ],
+      "title": "Epoch AI сравнила способы масштабирования агентов на FrontierMath Erdős"
+    },
+    {
+      "achievement": "Из исходного Lean-архива выделены 62 дополнительных результата, не объявленные авторами отдельно; для 60 сформированы самостоятельные формулировки и связки с исходными теоремами. Все 480 проверок (8 на формулировку) прошли.",
+      "category": "mathematics",
+      "event_date": "2026-12-16",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-16-alpoge-lean-further-theorems",
+      "model": "Claude (версия не установлена)",
+      "organization": "Эндрю Сазерленд (MIT); Левент Альпёге и соавтор",
+      "significance": "B",
+      "source_date": "2026-12-16",
+      "sources": [
+        "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      ],
+      "title": "Независимая проверка дополнительных формулировок Альпёге и соавтора"
+    },
+    {
+      "achievement": "Открытые веса (MIT). По сообщению DeepSeek, обновление улучшает долгие агентные задачи; параллельные вызовы инструментов сокращают время в сценариях разработчика.",
+      "category": "models",
+      "event_date": "2026-12-14",
+      "evidence_status": "official_release",
+      "id": "2026-12-14-deepseek-v41-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "organization": "DeepSeek",
+      "significance": "B",
+      "source_date": "2026-12-14",
+      "sources": [
+        "https://api-docs.deepseek.com/news/news261214/",
+        "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      ],
+      "title": "Вышло обновление DeepSeek V4.1 Flash 1214"
     }
   ],
   "posts": [
