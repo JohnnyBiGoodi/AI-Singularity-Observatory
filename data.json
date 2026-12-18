@@ -1023,6 +1023,38 @@
         "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
       ],
       "title": "Вышло обновление DeepSeek V4.1 Flash 1214"
+    },
+    {
+      "achievement": "AoPS Bench, 400 задач: 4 SmolSwarm-9B — 76,0% и 75 600 выходных токенов на задачу; 16 базовых Qwen3.5-9B — 74,6% и около 360 000. При четырёх агентах на SmallMath: 80,5% → 85,2%.",
+      "category": "agents",
+      "event_date": "2026-12-17",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-17-smolswarm-9b",
+      "model": "SmolSwarm-9B; Qwen3.5-9B",
+      "organization": "Hugging Face",
+      "significance": "B",
+      "source_date": "2026-12-17",
+      "sources": [
+        "https://huggingface.co/blog/smolswarm",
+        "https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B"
+      ],
+      "title": "SmolSwarm: четыре обученных агента почти в пять раз экономнее по выходным токенам"
+    },
+    {
+      "achievement": "Nano: 95 млрд параметров, 6,7 млрд активных, $0,105/$0,30 за 1 млн входных/выходных токенов. Flash: 422 млрд, 24,1 млрд активных, $0,21/$0,60. Оба: заявленное окно 1 млн, текст и изображения на входе.",
+      "category": "models",
+      "event_date": "2026-12-17",
+      "evidence_status": "official_release",
+      "id": "2026-12-17-mistral-5-nano-flash",
+      "model": "Mistral 5 Nano; Mistral 5 Flash",
+      "organization": "Mistral AI; NVIDIA",
+      "significance": "B",
+      "source_date": "2026-12-17",
+      "sources": [
+        "https://mistral.ai/news/mistral-5/",
+        "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+      ],
+      "title": "Mistral 5 Nano и Flash вышли с открытыми весами"
     }
   ],
   "posts": [
