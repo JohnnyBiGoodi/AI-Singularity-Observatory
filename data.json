@@ -1264,6 +1264,15 @@
       "slug": "2026-12-18-smolswarm-9b",
       "title": "SmolSwarm: четыре обученных агента почти в пять раз экономнее по выходным токенам",
       "topic": "agents"
+    },
+    {
+      "body": "19 декабря 2026\n\n18 декабря Artificial Analysis выпустила Intelligence Index v5.1. Тест FrontierPhysics заменил CritPt v2 Hard: теперь одна из составляющих индекса проверяет, как агенты выполняют исследовательскую задачу от обзора литературы до отчёта. Тесты на автоматизацию и работу с PDF тоже обновились.\n\nВ стартовом срезе Claude Fable 5.2 (max) набрала 62 балла, GPT-6.3 Astra (max) — 61. Среди моделей с доступными весами лидирует Kimi K3.1 Pro (43, с ограничениями на коммерческое использование), а среди моделей с разрешительной лицензией — DeepSeek V4.1 Flash 1214 (max, 38). Средний балл снизился примерно на три пункта после смены методики. Это не означает, что модели стали слабее.\n\n[Анонс и результаты Artificial Analysis](https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1)\n\n#Benchmarks #Physics #LLM",
+      "date": "2026-12-19",
+      "event": "2026-12-18",
+      "message": 49,
+      "slug": "2026-12-19-aa-index-51",
+      "title": "Artificial Analysis обновила индекс: в него вошли исследовательские задачи по физике",
+      "topic": "progress"
     }
   ],
   "scores": [
