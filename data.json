@@ -1282,6 +1282,15 @@
       "slug": "2026-12-19-anthropic-pretraining-safeguards",
       "title": "Anthropic ограничит помощь с предобучением LLM в следующей Claude Opus",
       "topic": "science"
+    },
+    {
+      "body": "19 декабря 2026\n\n18 декабря Google начала выпуск Gemini Helium в Gemini API и AI Studio. Модель рассчитана на большой поток задач, в том числе на параллельную работу агентов. В тесте Google GraphWalks на контексте от 256 тыс. до 1 млн токенов Helium набрала 86,8% по F1 против 58,5% у Gemini 4 Hydrogen (+28,3 п. п.).\n\nПо оценке Google, во внутренних тестах программирования затраты при режиме medium снизились на 20–30%. Это результат конкретных тестов, не обещание экономии на любом проекте. Заявленное окно контекста — 1 млн токенов; тариф API — $1,50 за миллион входных токенов и $7,50 за миллион выходных.\n\n[Анонс Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · [Карточка модели и тесты](https://deepmind.google/models/model-cards/gemini-helium/)\n\n#LLM #AIAgents #Benchmarks",
+      "date": "2026-12-19",
+      "event": "2026-12-18",
+      "message": 51,
+      "slug": "2026-12-19-gemini-helium",
+      "title": "Google выпустила Gemini Helium для массовых задач и параллельных агентов",
+      "topic": "models"
     }
   ],
   "scores": [
