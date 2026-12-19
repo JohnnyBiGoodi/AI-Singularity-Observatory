@@ -1055,6 +1055,52 @@
         "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
       ],
       "title": "Mistral 5 Nano и Flash вышли с открытыми весами"
+    },
+    {
+      "achievement": "В v5.1 FrontierPhysics заменил CritPt v2 Hard; обновлены AutomationBench-AA и GDP.pdf. На старте Fable 5.2 (max) и GPT-6.3 Astra (max) набрали 62 и 61 балл. Среди открытых весов лидирует Kimi K3.1 Pro (43; ограничения коммерческого использования), среди моделей с разрешительной лицензией — DeepSeek V4.1 Flash 1214 (max, 38).",
+      "category": "benchmarks",
+      "event_date": "2026-12-18",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-18-aa-index-51",
+      "model": null,
+      "organization": "Artificial Analysis",
+      "significance": "B",
+      "source_date": "2026-12-18",
+      "sources": [
+        "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+      ],
+      "title": "Artificial Analysis обновила индекс: в него вошли исследовательские задачи по физике"
+    },
+    {
+      "achievement": "18 декабря Anthropic объявила о блокировке задач, связанных с предобучением LLM, начиная со следующей Opus, и сообщила об изменениях в обучении публичных моделей.",
+      "category": "ai_research",
+      "event_date": "2026-12-18",
+      "evidence_status": "claim",
+      "id": "2026-12-18-anthropic-pretraining-safeguards",
+      "model": "Следующая Claude Opus (версия не объявлена)",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-18",
+      "sources": [
+        "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      ],
+      "title": "Anthropic ограничит помощь с предобучением LLM в следующей Claude Opus"
+    },
+    {
+      "achievement": "GraphWalks BFS, 256 тыс.–1 млн токенов: F1 86,8% против 58,5% у Hydrogen по карточке Google. Заявленное окно 1 млн. Тарифы $1,50/$7,50 за 1 млн входных/выходных токенов.",
+      "category": "models",
+      "event_date": "2026-12-18",
+      "evidence_status": "official_release",
+      "id": "2026-12-18-gemini-helium",
+      "model": "Gemini Helium; Gemini 4 Hydrogen",
+      "organization": "Google DeepMind",
+      "significance": "B",
+      "source_date": "2026-12-18",
+      "sources": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "https://deepmind.google/models/model-cards/gemini-helium/"
+      ],
+      "title": "Google выпустила Gemini Helium для массовых задач и параллельных агентов"
     }
   ],
   "posts": [
@@ -3221,6 +3267,63 @@
       "source_date": "2026-12-17",
       "source_type": "developer_spec",
       "source_url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "unit": "k_tokens"
+    },
+    {
+      "benchmark": "GraphWalks F1",
+      "benchmark_version": "Карточка релиза 2026-12-18",
+      "conditions": "Режим рассуждений не указан в таблице",
+      "direction": "higher",
+      "event_id": "2026-12-18-gemini-helium",
+      "measured_date": "",
+      "measurement_id": "helium-launch-graphwalks",
+      "methodology": "Тест Google; BFS, 256 тыс.–1 млн токенов",
+      "model_version": "Gemini Helium",
+      "observed_date": "2026-12-19",
+      "organization": "Google DeepMind",
+      "rank": "",
+      "score": "86.8",
+      "source_date": "2026-12-18",
+      "source_type": "developer_research",
+      "source_url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "GraphWalks F1",
+      "benchmark_version": "Карточка релиза 2026-12-18",
+      "conditions": "Режим рассуждений не указан в таблице",
+      "direction": "higher",
+      "event_id": "2026-12-18-gemini-helium",
+      "measured_date": "",
+      "measurement_id": "hydrogen-launch-graphwalks",
+      "methodology": "Тест Google; BFS, 256 тыс.–1 млн токенов",
+      "model_version": "Gemini 4 Hydrogen",
+      "observed_date": "2026-12-19",
+      "organization": "Google DeepMind",
+      "rank": "",
+      "score": "58.5",
+      "source_date": "2026-12-18",
+      "source_type": "developer_research",
+      "source_url": "https://deepmind.google/models/model-cards/gemini-helium/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Окно контекста",
+      "benchmark_version": "Карточка релиза 2026-12-18",
+      "conditions": "Заявленное окно; не измерение производительности",
+      "direction": "",
+      "event_id": "2026-12-18-gemini-helium",
+      "measured_date": "",
+      "measurement_id": "helium-launch-context",
+      "methodology": "Спецификация Google",
+      "model_version": "Gemini Helium",
+      "observed_date": "2026-12-19",
+      "organization": "Google DeepMind",
+      "rank": "",
+      "score": "1000",
+      "source_date": "2026-12-18",
+      "source_type": "developer_spec",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "unit": "k_tokens"
     }
   ]
