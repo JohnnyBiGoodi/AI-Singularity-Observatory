@@ -3399,6 +3399,44 @@
       "source_type": "developer_spec",
       "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "unit": "k_tokens"
+    },
+    {
+      "benchmark": "Опрос исследователей OpenAI о решениях Codex",
+      "benchmark_version": "Отчёт 2026-12-18",
+      "conditions": "Только решения с важностью 7/7 по оценке участника; число попыток в этой подгруппе не указано.",
+      "direction": "higher",
+      "event_id": "2026-12-18-openai-codex-oversight",
+      "measured_date": "",
+      "measurement_id": "openai-codex-oversight-most-important-20261218",
+      "methodology": "Доля правильных ответов среди вопросов с выбранным вариантом; ретроспективный внутренний опрос.",
+      "model_version": "Codex (версия не раскрыта)",
+      "observed_date": "2026-12-18",
+      "organization": "OpenAI",
+      "rank": "",
+      "score": "51",
+      "source_date": "2026-12-18",
+      "source_type": "developer_claim",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Опрос исследователей OpenAI о решениях Codex",
+      "benchmark_version": "Отчёт 2026-12-18",
+      "conditions": "Все уровни важности; 266 попыток из 540 вопросов; 94 исследователя.",
+      "direction": "higher",
+      "event_id": "2026-12-18-openai-codex-oversight",
+      "measured_date": "",
+      "measurement_id": "openai-codex-oversight-all-20261218",
+      "methodology": "Доля правильных ответов среди вопросов с выбранным вариантом; ретроспективный внутренний опрос.",
+      "model_version": "Codex (версия не раскрыта)",
+      "observed_date": "2026-12-18",
+      "organization": "OpenAI",
+      "rank": "",
+      "score": "45",
+      "source_date": "2026-12-18",
+      "source_type": "developer_claim",
+      "source_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "unit": "percent"
     }
   ]
 }
