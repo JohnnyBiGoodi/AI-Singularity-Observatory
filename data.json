@@ -1180,6 +1180,86 @@
         "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
       ],
       "title": "OpenAI приостановила использование EIM1 после отклонения от задачи"
+    },
+    {
+      "achievement": "21 декабря Anthropic выпустила обе модели. По опубликованному компанией сравнению FrontierCode 2.0 в режиме Medium, Opus выросла с 31% до 56% (+25 п.п.) относительно Opus 5.5, Sonnet — с 15% до 47% (+32 п.п.) относительно Sonnet 5.5.\n\nНезависимая оценка Artificial Analysis: Opus 5.6 (max) заняла первое место в Intelligence Index v5.1 с 65 баллами против 55 у Opus 5.5 (max). В режиме xhigh её 62 балла совпадают с Fable 5.2 (max), при средней стоимости задания $3,35 против $32,63. Это не означает превосходства на всех тестах. Цены API остались прежними: $4/$20 у Opus и $2/$10 у Sonnet за миллион входных/выходных токенов.",
+      "category": "models",
+      "event_date": "2026-12-21",
+      "evidence_status": "official_release",
+      "id": "2026-12-21-claude-56-release",
+      "model": "Claude Opus 5.6; Claude Sonnet 5.6",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      ],
+      "title": "Claude Opus 5.6 и Sonnet 5.6: заметный скачок в программировании"
+    },
+    {
+      "achievement": "Также 21 декабря Anthropic сообщила о первом эксперименте с 14-дневной задержкой допуска новой внутренней модели к исследованиям по повышению возможностей ИИ: оцениваемая доля её вычислений на такие работы составила 0,3% против 12% у предшественницы за первые 14 дней. Это оценка соблюдения ограничения, а не измерение темпа прогресса.",
+      "category": "ai_research",
+      "event_date": "2026-12-17",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-21-anthropic-waiting-pilot",
+      "model": "Model 8; Model 7",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://www.anthropic.com/news/piloting-a-speed-limit"
+      ],
+      "title": "Anthropic: результат пилота 14-дневной задержки допуска внутренней модели к исследованиям возможностей ИИ"
+    },
+    {
+      "achievement": "21 декабря OpenAI представила Voyager, программу ограниченного доступа к передовым моделям для отдельных организаций. Первая модель GPT-Ada уже участвовала в двух исследованиях.\n\nФизики Бруно Де Лука, Ева Сильверстайн и Гонсало Торроба разработали более простое описание ускоренно расширяющейся Вселенной в рамках M-теории. ИИ предложил новый синтез прежних научных идей; авторы уточняли физические предпосылки и проверяли устойчивость полученной модели (препринт от 18 декабря).\n\nВ отдельной работе Натаниэль Крейг совместно с GPT-Ada предложил теоретический подход к моделированию динамики Стандартной модели во времени. Это шаг к расчётам, а не уже выполненная полная симуляция Стандартной модели.\n\nОбе работы остаются препринтами. Это результаты сотрудничества физиков и ИИ, а не доказательство полной автономности ИИ или экспериментальное подтверждение M-теории.",
+      "category": "physics",
+      "event_date": "2026-12-21",
+      "evidence_status": "preliminary",
+      "id": "2026-12-21-gpt-ada-physics",
+      "model": "GPT-Ada",
+      "organization": "OpenAI / Bruno De Luca, Eva Silverstein, Gonzalo Torroba / Nathaniel Craig",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://openai.com/index/gpt-ada-physics/",
+        "https://openai.com/index/voyager/",
+        "https://arxiv.org/abs/2612.30255",
+        "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf"
+      ],
+      "title": "GPT-Ada помогла исследователям продвинуться в теоретической физике"
+    },
+    {
+      "achievement": "22 декабря китайская Moonshot AI начала развёртывание своей первой модели Flash. Kimi K3.2 Flash принимает текст, изображения и видео. Объявленные цены будущего API: $0,30 за миллион входных токенов и $1,20 за миллион выходных. Веса пока не опубликованы.\n\nПо отчёту Artificial Analysis от 21 декабря, модель получила 43 балла в Intelligence Index v5.1, столько же, сколько K3.1 Pro. На FrontierCode-AA 2.0 результат выше: 30% против 25% (+5 п.п.), а на FrontierPhysics 10% против 5%, хотя средний расход выходных токенов в общем индексе вырос в 3,4 раза. Поэтому низкая цена токена сама по себе не гарантирует пропорционального удешевления задачи.\n\nРазработчик отмечает, что K3.1 Pro всё ещё предпочтительнее для самых сложных задач. Flash расширяет выбор для массового применения; веса и их лицензию компания обещает объявить позже.",
+      "category": "models",
+      "event_date": "2026-12-22",
+      "evidence_status": "official_release",
+      "id": "2026-12-22-kimi-k32-flash",
+      "model": "Kimi K3.2 Flash",
+      "organization": "Moonshot AI",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+        "https://artificialanalysis.ai/articles/kimi-k3-2-flash"
+      ],
+      "title": "Moonshot выпустила Kimi K3.2 Flash: доступная модель с контекстом 1 млн токенов"
+    },
+    {
+      "achievement": "В отчёте от 21 декабря приведены оценочные доли работ в октябре 2026 на уровнях автономности AL4 и выше: анализ 78%, создание 74%, коммуникация 70%, запуск 64%, проектирование 32%, принятие решений 14%. AL4 предполагает надзор человека. Оценки получены с помощью Claude по следам работ, не калиброваны; не измеряют скорость развития ИИ.",
+      "category": "ai_research",
+      "event_date": "2026-12-21",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-21-anthropic-research-automation-survey",
+      "model": "Claude (внутренние исследовательские агенты; точные версии не указаны)",
+      "organization": "Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://www.anthropic.com/research/ai-changing-ai-research"
+      ],
+      "title": "Anthropic: оценка автономности этапов исследований ИИ"
     }
   ],
   "posts": [
