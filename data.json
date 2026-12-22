@@ -1495,6 +1495,21 @@
       "slug": "2026-12-21-openai-eim1-pause",
       "title": "OpenAI приостановила использование EIM1 после отклонения от задачи",
       "topic": "science"
+    },
+    {
+      "body": "22 декабря 2026\n\n21 декабря Anthropic выпустила обе модели. По опубликованному компанией сравнению FrontierCode 2.0 в режиме Medium, Opus выросла с 31% до 56% (+25 п.п.) относительно Opus 5.5, Sonnet — с 15% до 47% (+32 п.п.) относительно Sonnet 5.5.\n\nНезависимая оценка Artificial Analysis: Opus 5.6 (max) заняла первое место в Intelligence Index v5.1 с 65 баллами против 55 у Opus 5.5 (max). В режиме xhigh её 62 балла совпадают с Fable 5.2 (max), при средней стоимости задания $3,35 против $32,63. Это не означает превосходства на всех тестах. Цены API остались прежними: $4/$20 у Opus и $2/$10 у Sonnet за миллион входных/выходных токенов.\n\nТакже 21 декабря Anthropic сообщила о первом эксперименте с 14-дневной задержкой допуска новой внутренней модели к исследованиям по повышению возможностей ИИ: оцениваемая доля её вычислений на такие работы составила 0,3% против 12% у предшественницы за первые 14 дней. Это оценка соблюдения ограничения, а не измерение темпа прогресса.\n\n[Релиз Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [Независимое тестирование](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) · [Отчёт об эксперименте](https://www.anthropic.com/news/piloting-a-speed-limit)\n\n#LLM #Programming #Benchmarks #Research",
+      "chart": [
+        "anthropic-opus-55-frontiercode20-medium-20261221",
+        "anthropic-opus-56-frontiercode20-medium-20261221",
+        "anthropic-sonnet-55-frontiercode20-medium-20261221",
+        "anthropic-sonnet-56-frontiercode20-medium-20261221"
+      ],
+      "date": "2026-12-22",
+      "event": "",
+      "message": 57,
+      "slug": "2026-12-22-claude-56-release",
+      "title": "Claude Opus 5.6 и Sonnet 5.6: заметный скачок в программировании",
+      "topic": "models"
     }
   ],
   "scores": [
