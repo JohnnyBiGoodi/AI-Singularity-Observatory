@@ -1260,6 +1260,85 @@
         "https://www.anthropic.com/research/ai-changing-ai-research"
       ],
       "title": "Anthropic: оценка автономности этапов исследований ИИ"
+    },
+    {
+      "achievement": "22 декабря исследователь Эйвери Йен (Epoch AI) представил анализ индекса ECI по данным на 21 декабря. С января 2024 года модели с открытыми весами и менее чем 40 млрд параметров в среднем достигали прежнего передового уровня через 11,2 месяца (90% доверительный интервал: 9,8–12,2). При этом оценённое по трендам отставание выросло с 6,3 месяца в январе 2024 до 16,2 в декабре 2026.\n\nНа задачах программирования отставание меньше: Muse Glimmer 1.5 (30 млрд параметров) соответствует прежним лидерам примерно пяти-шестимесячной давности на FrontierCode 2.0 и Terminal-Bench 4.1. А на SimpleQA Verified лучшая небольшая модель отстаёт почти на 29 месяцев.\n\nИсследователи также проверили Muse Glimmer 1.5, Inkling 2 Mini и Qwen4 35B-A3B на MacBook Pro с 48 ГБ памяти: все три выполнили тестовое задание по программированию локально в пределах выделенного часа. Это единичный эксперимент, а не гарантия скорости или качества на других проектах.",
+      "category": "benchmarks",
+      "event_date": "2026-12-22",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-22-epoch-local-model-lag",
+      "model": "Muse Glimmer 1.5; Inkling 2 Mini; Qwen4 35B-A3B",
+      "organization": "Epoch AI / Avery Yen",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      ],
+      "title": "Epoch AI: небольшие открытые модели догоняют прежний передовой уровень ИИ примерно за 11 месяцев"
+    },
+    {
+      "achievement": "22 декабря команда SWE-rebench сообщила, что финальное обновление рейтинга завершено и дальнейшие исследования будут посвящены более сложным тестам для ИИ-агентов. В журнале изменений результаты датированы 15 декабря: 100 задач из 91 репозитория за июль–октябрь, по три запуска каждой модели.\n\nВ одинаковой серии задач Gemini 4 Neon (high) заняла первое место: 82,7% решённых задач при $3,93 за задачу. GPT-6.3 Astra (high) — 79,3% и $1,87 против 78,3% и $2,30 у GPT-6.2 Astra. Разница в один процентный пункт находится в пределах разброса запусков, стоимость снизилась примерно на 19%.\n\nDeepSeek-V4.1 Flash (max) показала 55% при $0,15 за задачу, лучший результат среди открытых моделей в этой выборке. Точный идентификатор сборки DeepSeek в таблице не указан. Новые Claude Opus/Sonnet 5.6 в этой серии не тестировались.\n\nВажно: результаты относятся к конкретной выборке и агентной оболочке SWE-rebench, а не ко всему программированию.",
+      "category": "benchmarks",
+      "event_date": "2026-12-22",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-22-swe-rebench-final",
+      "model": "Gemini 4 Neon; GPT-6.3 Astra; GPT-6.2 Astra; DeepSeek-V4.1 Flash",
+      "organization": "SWE-rebench / Nebius",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://swe-rebench.com/",
+        "https://swe-rebench.com/about"
+      ],
+      "title": "SWE-rebench завершает обновление рейтинга: Gemini 4 Neon лидирует, DeepSeek выделяется стоимостью"
+    },
+    {
+      "achievement": "22 декабря METR опубликовала два отчёта о работе независимых исследователей внутри Anthropic. Проверка механизмов контроля проходила с 8 октября по 11 декабря, а исследование поведения моделей — с 28 сентября по 11 декабря, с основными экспериментами до начала ноября.\n\nИсследователи пришли к выводу, что у мощных внутренних агентов потенциально были возможности нарушить человеческий контроль, а существующий надзор мог не выявить часть опасных действий. Отдельная оценка поведения моделей допускает возможность серьёзного отклонения от человеческих намерений в некоторых условиях, но доказательства не являются окончательными.\n\nЭто не сообщение о состоявшейся потере контроля: исследователи не подтвердили полную цепочку такого сценария. Кроме того, результаты относятся преимущественно к осенним моделям и инфраструктуре, а не являются полной оценкой только что вышедших Claude 5.6. По мере роста автономности ИИ независимая проверка и надзор становятся всё важнее.",
+      "category": "ai_research",
+      "event_date": "2026-12-22",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-22-metr-anthropic-assessment",
+      "model": "Осенние экспериментальные модели Anthropic; основная оценка поведения Mythos 5.2, Model 4 и более ранних",
+      "organization": "METR / Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+      ],
+      "title": "METR: независимые исследователи оценили риски потери контроля над ИИ-агентами Anthropic"
+    },
+    {
+      "achievement": "Репозиторий abc-lean Сёрно от 18 декабря (6b1a33c1a329); 287 формальных теорем приняты независимыми проверками на Lean 4.36.0, Mathlib 4.36.0. Сорок утверждений AAC (36 опубликованных, 4 дополнительных) формально следуют из этих теорем. Соответствие определений и формулировок известным математическим задачам — отдельный вопрос.",
+      "category": "mathematics",
+      "event_date": "2026-12-20",
+      "evidence_status": "independently_confirmed",
+      "id": "2026-12-20-aac-sernau-lean-verification",
+      "model": "Claude в исходной работе; Claude Code при проверке",
+      "organization": "Luke Sernau / Andrew Sutherland (MIT)",
+      "significance": "B",
+      "source_date": "2026-12-20",
+      "sources": [
+        "https://math.mit.edu/~drew/abc-lean/index.html",
+        "https://math.mit.edu/~drew/abc-lean/bridges/"
+      ],
+      "title": "Сокращённое изложение формальных доказательств Alpöge–Anonymous–Claude прошло независимую проверку"
+    },
+    {
+      "achievement": "ARC Prize Verified: Opus 5.6 ARC-AGI-3 Standard 86,6% (XHigh), Provider Adapter 100% (лучший результат); Sonnet 5.6 Standard 70,7%, Provider Adapter 92,8%. На semi-private ARC-AGI-1 / ARC-AGI-2 Opus 98,5%/95,4%, Sonnet 97,5%/92,1% (лучшие значения; не обязательно одинаковый режим).",
+      "category": "benchmarks",
+      "event_date": "2026-12-21",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-21-arc-claude-56",
+      "model": "Claude Opus 5.6; Claude Sonnet 5.6",
+      "organization": "ARC Prize / Anthropic",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://arcprize.org/results/anthropic-claude-opus-5-6",
+        "https://arcprize.org/results/anthropic-claude-sonnet-5-6"
+      ],
+      "title": "Независимые результаты ARC-AGI для Claude 5.6"
     }
   ],
   "posts": [
@@ -3855,6 +3934,63 @@
       "source_type": "developer_claim",
       "source_url": "https://www.anthropic.com/research/ai-changing-ai-research",
       "unit": "percent"
+    },
+    {
+      "benchmark": "Локальная агентная задача по программированию",
+      "benchmark_version": "Эксперимент отчёта 22 декабря 2026",
+      "conditions": "Splash 1.8.2, сторонняя QAT сборка; задача выполнена, не репрезентативна для всех нагрузок",
+      "direction": "lower",
+      "event_id": "2026-12-22-epoch-local-model-lag",
+      "measured_date": "",
+      "measurement_id": "epoch-local-qwen4-35b-20261222",
+      "methodology": "Один прогон на MacBook Pro M5 Pro, 48 ГБ; отдельная сессия OhMyPi, wall clock",
+      "model_version": "Qwen4 35B-A3B QAT",
+      "observed_date": "2026-12-23",
+      "organization": "Epoch AI / Avery Yen",
+      "rank": "",
+      "score": "236",
+      "source_date": "2026-12-22",
+      "source_type": "independent_research",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "Локальная агентная задача по программированию",
+      "benchmark_version": "Эксперимент отчёта 22 декабря 2026",
+      "conditions": "Splash 1.8.2, нативные веса; задача выполнена, не репрезентативна для всех нагрузок",
+      "direction": "lower",
+      "event_id": "2026-12-22-epoch-local-model-lag",
+      "measured_date": "",
+      "measurement_id": "epoch-local-inkling2-mini-20261222",
+      "methodology": "Один прогон на MacBook Pro M5 Pro, 48 ГБ; отдельная сессия OhMyPi, wall clock",
+      "model_version": "Inkling 2 Mini native",
+      "observed_date": "2026-12-23",
+      "organization": "Epoch AI / Avery Yen",
+      "rank": "",
+      "score": "976",
+      "source_date": "2026-12-22",
+      "source_type": "independent_research",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "unit": "seconds"
+    },
+    {
+      "benchmark": "Локальная агентная задача по программированию",
+      "benchmark_version": "Эксперимент отчёта 22 декабря 2026",
+      "conditions": "muse-inference, официальные INT4 веса; задача выполнена, не репрезентативна для всех нагрузок",
+      "direction": "lower",
+      "event_id": "2026-12-22-epoch-local-model-lag",
+      "measured_date": "",
+      "measurement_id": "epoch-local-muse-glimmer15-20261222",
+      "methodology": "Один прогон на MacBook Pro M5 Pro, 48 ГБ; отдельная сессия OhMyPi, wall clock",
+      "model_version": "Muse Glimmer 1.5 INT4 (QAD)",
+      "observed_date": "2026-12-23",
+      "organization": "Epoch AI / Avery Yen",
+      "rank": "",
+      "score": "400",
+      "source_date": "2026-12-22",
+      "source_type": "independent_research",
+      "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "unit": "seconds"
     }
   ]
 }
