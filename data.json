@@ -740,7 +740,8 @@
         "https://math.mit.edu/~drew/erh/",
         "https://math.mit.edu/~drew/abc/",
         "https://math.mit.edu/~drew/schanuel/",
-        "https://www.claymath.org/millennium/riemann-hypothesis/"
+        "https://www.claymath.org/millennium/riemann-hypothesis/",
+        "https://math.mit.edu/~drew/erh/index.html"
       ],
       "title": "Двенадцать рукописей OpenAI по теории чисел и первые независимые проверки Lean"
     },
@@ -1162,7 +1163,8 @@
       "sources": [
         "https://github.com/openai/math/pull/10",
         "https://math.mit.edu/~drew/openai-bsd/",
-        "https://www.claymath.org/millennium-problems/"
+        "https://www.claymath.org/millennium-problems/",
+        "https://math.mit.edu/~drew/openai-bsd/index.html"
       ],
       "title": "Гипотеза Бёрча — Свиннертона-Дайера: формальное доказательство ранговой части прошло независимую проверку"
     },
@@ -1243,7 +1245,9 @@
       "source_date": "2026-12-22",
       "sources": [
         "https://www.kimi.com/en/blog/kimi-k3-2-flash",
-        "https://artificialanalysis.ai/articles/kimi-k3-2-flash"
+        "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
+        "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+        "https://www.kimi.com/news/kimi-k3-2-flash"
       ],
       "title": "Moonshot выпустила Kimi K3.2 Flash: доступная модель с контекстом 1 млн токенов"
     },
@@ -1405,6 +1409,72 @@
         "https://arxiv.org/abs/2612.28288"
       ],
       "title": "Google Research сообщила о предварительной работе по распознаванию молекулярных структур из экспериментальных ЯМР-данных"
+    },
+    {
+      "achievement": "24 декабря Artificial Analysis представила независимые результаты DeepRSI v1.1 от Hillclimb: 13 закрытых задач из реальных исследований машинного обучения. Агентам предоставляли исходный код и цель, а результаты проверяли на скрытых тестах. Использовалась оболочка Stirrup, одна попытка на задачу, до 48 часов или 3500 шагов. Точные даты испытаний не раскрыты.\n\nClaude Opus 5.6 (Max, Default Fallback) заняла первое место: 1987 Elo против 1794 у GPT-6.3 Astra (Max) и 1694 у Opus 5.5 (Max, Default Fallback). Прирост относительно предшественницы составил 293 пункта Elo. Средняя стоимость токенов на задачу — около $150 у лидера против $790 у Astra, без учёта GPU. Все модели продолжали улучшать результаты даже в последние 12 часов.\n\nВажное ограничение: у 7 из 11 моделей хотя бы один результат обнулили из-за нарушения правил теста. Это показывает, почему оценка длительной автономной работы должна включать независимую проверку, а не только итоговый балл. DeepRSI измеряет навыки ИИ-исследований, но не доказывает способность к неограниченному рекурсивному самосовершенствованию.",
+      "category": "benchmarks",
+      "event_date": "2026-12-24",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-24-deeprsi-v11",
+      "model": "Claude Opus 5.6 (Max, Default Fallback); GPT-6.3 Astra (Max); Claude Opus 5.5 (Max, Default Fallback)",
+      "organization": "Artificial Analysis / Hillclimb",
+      "significance": "B",
+      "source_date": "2026-12-24",
+      "sources": [
+        "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+        "https://artificialanalysis.ai/evaluations/deeprsi",
+        "https://www.deeprsi.com/blog/"
+      ],
+      "title": "DeepRSI 1.1: Claude Opus 5.6 лидирует в 48-часовых задачах ИИ-исследований"
+    },
+    {
+      "achievement": "24 декабря Эндрю Сазерленд (MIT) повторил проверку формализаций OpenAI по двум направлениям: расширенной гипотезе Римана (ERH) для дзета-функций Дедекинда и ранговой части гипотезы Бёрча — Свиннертона-Дайера вместе со связанными результатами.\n\nНа этот раз проверяющие машины создавались только после удаления машин сборки, в других зонах облака. Проверялись экспортированные доказательства и независимо собранные формулировки задач. Для ERH и связанного утверждения Hecke–Artin прошли все 16 проверок, для шести задач семейства BSD — все 48 из 48. Экспортированные данные совпали побайтно с результатами предыдущих проверок 12 и 20 декабря соответственно.\n\nЭто усиливает доверие к корректности проверенных формальных доказательств: воспроизводимый результат получен при более строгом разделении сборки и проверки. Речь не о новых решённых задачах и не о независимой экспертизе всех рукописей. Общая формула ведущего коэффициента BSD не доказана в проверенной ранговой части; институт Клэя по-прежнему относит задачи Римана и BSD к активным.",
+      "category": "mathematics",
+      "event_date": "2026-12-24",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-24-mit-erh-bsd-recheck",
+      "model": "Внутренние модели OpenAI, точные версии не раскрыты",
+      "organization": "Andrew V. Sutherland (MIT) / OpenAI",
+      "significance": "B",
+      "source_date": "2026-12-24",
+      "sources": [
+        "https://math.mit.edu/~drew/erh/index.html",
+        "https://math.mit.edu/~drew/openai-bsd/index.html",
+        "https://www.claymath.org/millennium-problems/"
+      ],
+      "title": "MIT: математические доказательства ИИ повторно прошли более строгую независимую проверку"
+    },
+    {
+      "achievement": "Группа примерно из 12 учёных уже несколько месяцев работает над физическими симуляциями и научным применением моделей. Объявлены две цели: совместные исследования и улучшение моделей посредством научных задач. Компания указывает на два декабрьских препринта о моделировании квантовых систем и совместный проект с CNRS, INRIA по открытому математическому набору данных. В собственных тестах Mistral 5 Flash получила 42/42 на задачах IMO 2026 с расходом менее $1; оба варианта решили по 11 из 12 задач Putnam 2026 (5 декабря, одна задача с ошибкой у каждого). Оценивание моделью, без веб-доступа и инструментов; не независимое человеческое судейство, даты фактических запусков неизвестны.",
+      "category": "ai_research",
+      "event_date": "2026-12-22",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-22-mistral-discovery",
+      "model": "Mistral 5 Flash, Mistral 5 Nano",
+      "organization": "Mistral AI",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://mistral.ai/news/mistral-discovery/",
+        "https://arxiv.org/abs/2612.08449",
+        "https://arxiv.org/abs/2612.15105"
+      ],
+      "title": "Mistral объявила исследовательскую группу Discovery для открытых научных инструментов"
+    },
+    {
+      "achievement": "23 декабря Nature Communications опубликовал статью об использовании универсальных LLM для определения структуры кристаллов по данным порошковой рентгеновской дифракции, через координацию существующего кристаллографического ПО без дополнительного обучения. Авторы повторили определение структуры с GPT-6 в отдельной вычислительной среде. Доступен издательский реферат и выдержки статьи; количественные показатели, длительность и полный объём участия человека не подтверждены доступным текстом.",
+      "category": "chemistry",
+      "event_date": "2026-12-23",
+      "evidence_status": "peer_reviewed",
+      "id": "2026-12-23-agentic-crystallography",
+      "model": "GPT-6; Codex; универсальные LLM",
+      "organization": "Nature Communications (исследовательская статья)",
+      "significance": "B",
+      "source_date": "2026-12-23",
+      "sources": [
+        "https://www.nature.com/articles/s41467-026-81391-x"
+      ],
+      "title": "Исследование применения LLM-агентов для определения кристаллических структур"
     }
   ],
   "posts": [
@@ -4111,25 +4181,6 @@
       "source_type": "independent_research",
       "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "unit": "seconds"
-    },
-    {
-      "benchmark": "Медианный взвешенный объём интерактивных токенов, изменение",
-      "benchmark_version": "Декабрьское обновление отчёта",
-      "conditions": "Фиксированные веса токенов; не измерение интеллектуальной продуктивности",
-      "direction": "",
-      "event_id": "2026-12-23-openai-research-acceleration-update",
-      "measured_date": "2026-11-24",
-      "measurement_id": "openai-blended-token-change-20261223",
-      "methodology": "Относительное изменение 28-дневных периодов до 18 октября и 24 ноября 2026",
-      "model_version": "Внутренние и публичные модели",
-      "observed_date": "2026-12-24",
-      "organization": "OpenAI",
-      "rank": "",
-      "score": "3",
-      "source_date": "2026-12-23",
-      "source_type": "developer_claim",
-      "source_url": "https://openai.com/index/research-acceleration-jagged-frontier/",
-      "unit": "percent"
     },
     {
       "benchmark": "Общее число параметров",
