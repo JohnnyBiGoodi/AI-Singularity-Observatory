@@ -18,6 +18,54 @@
       "title": "Комментарий Клэя о заявленном доказательстве гипотезы Римана"
     },
     {
+      "achievement": "В архивном посте приведена оценка 1,9 раза (95% ДИ 1,5–2,8) для темпа роста показателей Anthropic; не измерение темпа всей разработки ИИ.",
+      "category": "ai_research",
+      "event_date": "2026-11-05",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-11-05-metr-aeci-assessment",
+      "model": null,
+      "organization": "METR",
+      "significance": null,
+      "source_date": "2026-11-05",
+      "sources": [
+        "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+        "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/"
+      ],
+      "title": "Оценка изменения темпа роста индекса AECI"
+    },
+    {
+      "achievement": "Архивный пост передаёт прогноз; не доказательство наступления сингулярности.",
+      "category": "agi_asi",
+      "event_date": "2026-12-06",
+      "evidence_status": "forecast",
+      "id": "2026-12-06-altman-singularity-statement",
+      "model": null,
+      "organization": "OpenAI",
+      "significance": null,
+      "source_date": "2026-12-06",
+      "sources": [
+        "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/"
+      ],
+      "title": "Заявление Сэма Альтмана о перспективе сингулярности"
+    },
+    {
+      "achievement": "Архивный пост сообщает о пересечении внутреннего порога автоматизации и изменении оценки риска; автономное создание более сильной модели не установлено.",
+      "category": "ai_research",
+      "event_date": "2026-12-10",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-10-anthropic-automation-risk",
+      "model": "Model 7 (внутреннее обозначение согласно посту)",
+      "organization": "Anthropic",
+      "significance": null,
+      "source_date": "2026-12-10",
+      "sources": [
+        "https://www.anthropic.com/news/risk-report-updates",
+        "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf#page=3",
+        "https://www.anthropic.com/research/working-papers/2026-04"
+      ],
+      "title": "Отчёт Anthropic об автоматизации исследований ИИ"
+    },
+    {
       "achievement": "Обучение с подкреплением используется для поиска корректных алгоритмов матричного умножения.",
       "category": "programming",
       "event_date": "2022-10-05",
@@ -434,7 +482,9 @@
       "source_date": "2026-12-11",
       "sources": [
         "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "https://www.vals.ai/benchmarks/terminal-bench-4-1"
+        "https://www.vals.ai/benchmarks/terminal-bench-4-1",
+        "https://developers.openai.com/api/docs/changelog",
+        "https://developers.openai.com/api/docs/guides/persistent-reasoning"
       ],
       "title": "Выпуск GPT-6.3 Astra"
     },
@@ -1068,7 +1118,8 @@
       "significance": "B",
       "source_date": "2026-12-18",
       "sources": [
-        "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1"
+        "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5-1",
+        "https://artificialanalysis.ai/methodology/intelligence-benchmarking"
       ],
       "title": "Artificial Analysis обновила индекс: в него вошли исследовательские задачи по физике"
     },
@@ -1475,6 +1526,39 @@
         "https://www.nature.com/articles/s41467-026-81391-x"
       ],
       "title": "Исследование применения LLM-агентов для определения кристаллических структур"
+    },
+    {
+      "achievement": "Официальный репозиторий и карточка модели подтверждают выпуск открытых весов Hy4.1 flash и INT4 24 декабря. MoE: около 220 млрд параметров всего, включая ~64 млрд Engram; активные параметры по спецификации: 11,3 млрд текстовых плюс 0,43 млрд визуального энкодера. Заявлен контекст до 1 048 576 токенов. По оценке разработчика, OSWorld 2.1: 74,9% успешных задач, на 6,8 п.п. выше Hy4 flash. Даты, детальный протокол, число прогонов и режим теста не раскрыты. Цена осталась на уровне Hy4 flash; независимая репликация заявленного прироста не установлена. Tencent Hy License v1.0, не Apache 2.0; содержит дополнительные коммерческие условия для крупных MaaS-компаний.",
+      "category": "models",
+      "event_date": "2026-12-24",
+      "evidence_status": "official_release",
+      "id": "2026-12-24-tencent-hy41-flash",
+      "model": "Hy4.1 flash; Hy4.1 flash-INT4",
+      "organization": "Tencent Hunyuan",
+      "significance": "B",
+      "source_date": "2026-12-24",
+      "sources": [
+        "https://huggingface.co/tencent/Hy4.1-flash",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/README.md",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/LICENSE",
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash/commit/8ab6f5e62d8311290ccc467c8e1bdd13dc4a1ce3"
+      ],
+      "title": "Tencent выпустила веса Hy4.1 flash с улучшениями в работе за компьютером"
+    },
+    {
+      "achievement": "23 декабря опубликован препринт arXiv:2612.38225. Авторы сравнили четыре Gemini 4 с Claude Opus 5.5 и GPT-6 Astra на 11 359 заданиях в 12 наборах, на трёх уровнях усилий. Оценки включают документы, изображения, клинические сценарии и работу с ПО. По данным авторов, семейство Gemini 4 лидировало на 10 из 12 тестов при максимальном усилии; Neon имела наивысший средний результат при оценочной стоимости API в 2,6 раза ниже Opus 5.5, Helium сопоставима по точности при стоимости в 6,1 раза ниже. Шесть партнёрских кейсов; последующий аудит выявлял фактические и планировочные ошибки.",
+      "category": "medicine",
+      "event_date": "2026-12-23",
+      "evidence_status": "preliminary",
+      "id": "2026-12-23-gemini4-medicine-evaluation",
+      "model": "Gemini 4 Neon, Carbon, Helium, Hydrogen; Claude Opus 5.5; GPT-6 Astra",
+      "organization": "Google DeepMind / Samuel Schmidgall и соавторы",
+      "significance": "B",
+      "source_date": "2026-12-23",
+      "sources": [
+        "https://arxiv.org/abs/2612.38225"
+      ],
+      "title": "Препринт: оценка Gemini 4 в медицинских задачах с данными и инструментами"
     }
   ],
   "posts": [
@@ -4255,6 +4339,63 @@
       "source_date": "2026-12-23",
       "source_type": "developer_research",
       "source_url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Общие параметры",
+      "benchmark_version": "Релиз 2026-12-24",
+      "conditions": "Округлённое число всех параметров с Engram, ViT и DFly2.1; не производительность",
+      "direction": "",
+      "event_id": "2026-12-24-tencent-hy41-flash",
+      "measured_date": "",
+      "measurement_id": "tencent-hy41flash-total-20261224",
+      "methodology": "Спецификация Tencent; MoE",
+      "model_version": "Hy4.1 flash",
+      "observed_date": "2026-12-26",
+      "organization": "Tencent Hunyuan",
+      "rank": "",
+      "score": "220",
+      "source_date": "2026-12-24",
+      "source_type": "developer_spec",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/README.md",
+      "unit": "billion"
+    },
+    {
+      "benchmark": "Активные параметры (текст)",
+      "benchmark_version": "Релиз 2026-12-24",
+      "conditions": "Текстовая часть на токен; дополнительно ViT 0,43B; не общие параметры",
+      "direction": "",
+      "event_id": "2026-12-24-tencent-hy41-flash",
+      "measured_date": "",
+      "measurement_id": "tencent-hy41flash-active-text-20261224",
+      "methodology": "Спецификация Tencent; MoE",
+      "model_version": "Hy4.1 flash",
+      "observed_date": "2026-12-26",
+      "organization": "Tencent Hunyuan",
+      "rank": "",
+      "score": "11.3",
+      "source_date": "2026-12-24",
+      "source_type": "developer_spec",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/README.md",
+      "unit": "billion"
+    },
+    {
+      "benchmark": "OSWorld",
+      "benchmark_version": "2.1",
+      "conditions": "Оболочка, режим рассуждений, число запусков и дата теста не раскрыты; не независимый тест",
+      "direction": "higher",
+      "event_id": "2026-12-24-tencent-hy41-flash",
+      "measured_date": "",
+      "measurement_id": "tencent-hy41flash-osworld21-20261224",
+      "methodology": "Оценка Tencent; доля успешно выполненных задач",
+      "model_version": "Hy4.1 flash",
+      "observed_date": "2026-12-26",
+      "organization": "Tencent Hunyuan",
+      "rank": "",
+      "score": "74.9",
+      "source_date": "2026-12-24",
+      "source_type": "developer_claim",
+      "source_url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash/blob/main/README.md",
       "unit": "percent"
     }
   ]
