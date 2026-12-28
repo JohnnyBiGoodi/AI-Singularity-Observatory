@@ -1631,6 +1631,40 @@
         "https://mathworld.wolfram.com/TowerofHanoi.html"
       ],
       "title": "Общая гипотеза Фрейма–Стюарта для ханойских башен: формализация и второй подход"
+    },
+    {
+      "achievement": "Рукописи датированы 25 декабря; PR #11 с восемью рукописями и формализацией семейства 387 объединён с main 27 декабря в 07:10 UTC (коммит 0364b3e06d1c). Новое основное утверждение для всех абелевых многообразий над числовыми полями включает ранговую часть, конечность группы Тейта — Шафаревича и формулу ведущего коэффициента L-функции. 27 декабря 17:27 UTC Сазерленд сообщил о 11 из 11 экспортированных формальных задач (Lean 4.34.1, Mathlib 4.34.1), 70 из 88 проверок прошли, остальные ещё в работе. Основные NumberFieldBSD, StrongBSD и FCStrongBSD на этот момент в работе; все восемь проверок для RH эллиптических кривых и независимости монодромии завершены. Для всех задач вместе 18 097 модулей библиотеки доказательств, 3 577 472 строки, из них 2 738 913 строк кода. Человеческий вклад, длительность работы модели и стоимость именно этой серии не раскрыты. Клэй по-прежнему относит BSD к активным задачам.",
+      "category": "mathematics",
+      "event_date": "2026-12-27",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-27-openai-full-bsd-verification",
+      "model": "Неназванная внутренняя модель OpenAI",
+      "organization": "OpenAI / Andrew V. Sutherland (MIT)",
+      "significance": "A",
+      "source_date": "2026-12-27",
+      "sources": [
+        "https://github.com/openai/math/pull/11",
+        "https://github.com/openai/math/blob/main/lean/docs/387.md",
+        "https://math.mit.edu/~drew/full-bsd/",
+        "https://www.claymath.org/millennium-problems/",
+        "https://github.com/openai/math/blob/main/README.md"
+      ],
+      "title": "OpenAI заявила о полном доказательстве гипотезы Бёрча — Свиннертона-Дайера: MIT начал независимую проверку"
+    },
+    {
+      "achievement": "22 декабря MiniMax сообщила о проектировании специализированного ускорителя разреженного внимания. Исследователи ChipGPT ICT CAS спроектировали архитектуру и предоставили спецификацию; M4 с MiniMax Code создавал RTL и тесты, вызывал семь EDA-инструментов и итеративно доработал проект до топологии ICsprout 55 нм. Проект: 4,275 млн логических вентилей, 12,05 мм², расчётные 308 мВт при 1,2 В и 100 МГц. На двух FPGA при 100 МГц по отчёту пройдено 49,2 млн тестовых наборов без битовых расхождений, слой при контексте 32K занял 136 мкс. Заявленная энергоэффективность проекта до 7,86× против CUDA на RTX PRO 6000 Blackwell для конкретного разреженного внимания, 32K и равного ограничения задержки. FPGA-прототип выполнил часть расчётов при генерации видео H3, остальные на GPU. В Analog Design Bench (50 задач, SKY130/ngspice, изолированный верификатор, все проверки обязательны) разработчик сообщает результаты M3 июнь 6%, M3.1-Flash октябрь 24%, M4 декабрь 88,7%. После RL авторы сообщают улучшение результата более 30 п.п. против SFT и снижение среднего времени 97→66 мин.",
+      "category": "ai_research",
+      "event_date": "2026-12-22",
+      "evidence_status": "developer_claim",
+      "id": "2026-12-22-minimax-m4-eda-accelerator",
+      "model": "MiniMax M4, M3.1-Flash, M3",
+      "organization": "MiniMax / ChipGPT ICT CAS / EDA partners",
+      "significance": "B",
+      "source_date": "2026-12-22",
+      "sources": [
+        "https://www.minimax.io/blog/eda-chip-design"
+      ],
+      "title": "MiniMax M4: автоматизация разработки специализированного вычислителя и валидация на FPGA"
     }
   ],
   "posts": [
@@ -4696,6 +4730,63 @@
       "source_date": "2026-12-23",
       "source_type": "developer_research",
       "source_url": "https://arxiv.org/html/2612.39625v1",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Analog Design Bench",
+      "benchmark_version": "50 problems; version not disclosed",
+      "conditions": "Test period June 2026; exact test date, reasoning effort, harness unknown; SKY130/ngspice, pre-layout simulation",
+      "direction": "higher",
+      "event_id": "2026-12-22-minimax-m4-eda-accelerator",
+      "measured_date": "",
+      "measurement_id": "minimax-m3-analog-202606",
+      "methodology": "Developer reported pass rate; isolated checker, all required checks pass",
+      "model_version": "MiniMax M3",
+      "observed_date": "2026-12-28",
+      "organization": "MiniMax / ChipGPT ICT CAS / EDA partners",
+      "rank": "",
+      "score": "6",
+      "source_date": "2026-12-22",
+      "source_type": "developer_claim",
+      "source_url": "https://www.minimax.io/blog/eda-chip-design",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Analog Design Bench",
+      "benchmark_version": "50 problems; version not disclosed",
+      "conditions": "Test period October 2026; exact test date, reasoning effort, harness unknown; SKY130/ngspice, pre-layout simulation",
+      "direction": "higher",
+      "event_id": "2026-12-22-minimax-m4-eda-accelerator",
+      "measured_date": "",
+      "measurement_id": "minimax-m31-flash-analog-202610",
+      "methodology": "Developer reported pass rate; isolated checker, all required checks pass",
+      "model_version": "MiniMax M3.1-Flash",
+      "observed_date": "2026-12-28",
+      "organization": "MiniMax / ChipGPT ICT CAS / EDA partners",
+      "rank": "",
+      "score": "24",
+      "source_date": "2026-12-22",
+      "source_type": "developer_claim",
+      "source_url": "https://www.minimax.io/blog/eda-chip-design",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "Analog Design Bench",
+      "benchmark_version": "50 problems; version not disclosed",
+      "conditions": "Test period December 2026; exact test date, reasoning effort, harness unknown; SKY130/ngspice, pre-layout simulation",
+      "direction": "higher",
+      "event_id": "2026-12-22-minimax-m4-eda-accelerator",
+      "measured_date": "",
+      "measurement_id": "minimax-m4-analog-202612",
+      "methodology": "Developer reported pass rate; isolated checker, all required checks pass",
+      "model_version": "MiniMax M4",
+      "observed_date": "2026-12-28",
+      "organization": "MiniMax / ChipGPT ICT CAS / EDA partners",
+      "rank": "",
+      "score": "88.7",
+      "source_date": "2026-12-22",
+      "source_type": "developer_claim",
+      "source_url": "https://www.minimax.io/blog/eda-chip-design",
       "unit": "percent"
     }
   ]
