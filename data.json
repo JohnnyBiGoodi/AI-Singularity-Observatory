@@ -1665,6 +1665,57 @@
         "https://www.minimax.io/blog/eda-chip-design"
       ],
       "title": "MiniMax M4: автоматизация разработки специализированного вычислителя и валидация на FPGA"
+    },
+    {
+      "achievement": "Обновление MIT 29 декабря, 06:46 UTC: 88/88 проверок по 11 утверждениям семейства 387 завершились успешно. Для двух задач (RH эллиптических кривых и независимость монодромии) проверен коммит 0364b3e06d1c без поправок ещё 27 декабря; для девяти, включая NumberFieldBSD, StrongBSD, FCStrongBSD и SatoTate, проверен этот коммит с двумя поправками авторов от 28 декабря. В исходной версии ядро Lean не смогло завершить проверку экспортов девяти задач на машинах с памятью до 1,5 ТБ, остальные проверки прошли. Поправки затрагивают шесть файлов доказательства (31 строка добавлена, 12 удалено), проверяемые формулировки не менялись, SHA-256 экспортов формулировок совпал. После повторной сборки на изолированных машинах и проверки на новых машинах с 384 ГБ все восемь проверок для каждой задачи прошли. Comparator занимал от 1 ч 11 мин до 3 ч 17 мин и 10–14 ГБ пиковой памяти; paranoid kernel от 1 ч 20 мин до 4 ч 07 мин. Последняя проверка завершилась 03:04 UTC 29 декабря. Версия Lean формализации 4.34.1, проверяющие ядра 4.36.0 и 4.37.0-rc2.",
+      "category": "mathematics",
+      "event_date": "2026-12-29",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-29-mit-full-bsd-verification-complete",
+      "model": "Неназванная внутренняя модель OpenAI",
+      "organization": "Andrew V. Sutherland (MIT) / OpenAI",
+      "significance": "A",
+      "source_date": "2026-12-29",
+      "sources": [
+        "https://math.mit.edu/~drew/full-bsd/",
+        "https://github.com/openai/math/pull/11",
+        "https://github.com/openai/math/blob/main/lean/docs/387.md",
+        "https://www.claymath.org/millennium-problems/"
+      ],
+      "title": "MIT: все 88 формальных проверок полной гипотезы Бёрча — Свиннертона-Дайера успешно завершены"
+    },
+    {
+      "achievement": "Препринт 21 декабря: 45 симулированных физических экспериментов в восьми дисциплинах (10 типов роботов, 353 критерия), изолированное окружение Harbor/Isaac Sim 6.2. В опубликованном эксперименте восемь конфигураций, High reasoning, одна попытка на протокол, всего 360. С одинаковой оболочкой Codex 0.177.1 GPT-6.3 Astra полностью выполнила 26/45 (57,8%), GPT-6.2 Astra 15/45 (33,3%), GPT-6.2 Sol 7/45 (15,6%). +24,5 п.п. против Astra 6.2 по округлённым результатам. Совокупно 69/360 успешных; 29 различных протоколов решены хотя бы одной конфигурацией. Из 70 попыток с корректной обработкой образца, управлением и операциями 14 (20%) не дали всех наблюдений. Наиболее длинные протоколы (10+ критериев) выполнены в 2,8% попыток. Работа людей: постановка протоколов, тестирование и создание критериев; выполнение агентами в симуляторе.",
+      "category": "robotics",
+      "event_date": "2026-12-21",
+      "evidence_status": "preliminary",
+      "id": "2026-12-21-labatlas-benchmark",
+      "model": "GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol и другие",
+      "organization": "Yuming Fu и соавторы / CSU-JPG LabAtlas",
+      "significance": "B",
+      "source_date": "2026-12-21",
+      "sources": [
+        "https://arxiv.org/abs/2612.35038",
+        "https://csu-jpg.github.io/LabAtlas.github.io/",
+        "https://huggingface.co/datasets/CSU-JPG/LabAtlas"
+      ],
+      "title": "LabAtlas: оценка автономного выполнения научных экспериментов роботизированными агентами"
+    },
+    {
+      "achievement": "В changelog 28 декабря опубликованы дополнительные режимы Kimi K3.2 Flash: Low 28, Medium 33, High 39, Xhigh 41 балл Intelligence Index v5.1.1; у DeepSeek V4.1 Flash 1214 Non-reasoning 25, Low 35. Это отдельный снимок новых режимов тестирования существующих моделей, не новая версия весов.",
+      "category": "benchmarks",
+      "event_date": "2026-12-28",
+      "evidence_status": "independent_benchmark",
+      "id": "2026-12-28-aa-kimi-deepseek-effort-snapshot",
+      "model": "Kimi K3.2 Flash; DeepSeek V4.1 Flash 1214",
+      "organization": "Artificial Analysis",
+      "significance": "C",
+      "source_date": "2026-12-28",
+      "sources": [
+        "https://artificialanalysis.ai/changelog",
+        "https://artificialanalysis.ai/models/kimi-k3-2-flash"
+      ],
+      "title": "Artificial Analysis добавила результаты режимов рассуждений китайских моделей"
     }
   ],
   "posts": [
@@ -4796,6 +4847,63 @@
       "source_date": "2026-12-22",
       "source_type": "developer_claim",
       "source_url": "https://www.minimax.io/blog/eda-chip-design",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "LabAtlas CSR",
+      "benchmark_version": "arXiv:2612.35038v1; 45 protocols",
+      "conditions": "High effort; Codex 0.177.1; one trial per protocol; 2h cap; isolated Harbor/Isaac Sim 6.2; test date unknown",
+      "direction": "higher",
+      "event_id": "2026-12-21-labatlas-benchmark",
+      "measured_date": "",
+      "measurement_id": "labatlas-astra63-csr-20261221",
+      "methodology": "Complete Success Rate (all criteria satisfied); report by benchmark creators",
+      "model_version": "GPT-6.3 Astra",
+      "observed_date": "2026-12-29",
+      "organization": "Yuming Fu и соавторы / CSU-JPG LabAtlas",
+      "rank": "",
+      "score": "57.8",
+      "source_date": "2026-12-21",
+      "source_type": "independent_benchmark",
+      "source_url": "https://csu-jpg.github.io/LabAtlas.github.io/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "LabAtlas CSR",
+      "benchmark_version": "arXiv:2612.35038v1; 45 protocols",
+      "conditions": "High effort; Codex 0.177.1; one trial per protocol; 2h cap; isolated Harbor/Isaac Sim 6.2; test date unknown",
+      "direction": "higher",
+      "event_id": "2026-12-21-labatlas-benchmark",
+      "measured_date": "",
+      "measurement_id": "labatlas-astra62-csr-20261221",
+      "methodology": "Complete Success Rate (all criteria satisfied); report by benchmark creators",
+      "model_version": "GPT-6.2 Astra",
+      "observed_date": "2026-12-29",
+      "organization": "Yuming Fu и соавторы / CSU-JPG LabAtlas",
+      "rank": "",
+      "score": "33.3",
+      "source_date": "2026-12-21",
+      "source_type": "independent_benchmark",
+      "source_url": "https://csu-jpg.github.io/LabAtlas.github.io/",
+      "unit": "percent"
+    },
+    {
+      "benchmark": "LabAtlas CSR",
+      "benchmark_version": "arXiv:2612.35038v1; 45 protocols",
+      "conditions": "High effort; Codex 0.177.1; one trial per protocol; 2h cap; isolated Harbor/Isaac Sim 6.2; test date unknown",
+      "direction": "higher",
+      "event_id": "2026-12-21-labatlas-benchmark",
+      "measured_date": "",
+      "measurement_id": "labatlas-sol62-csr-20261221",
+      "methodology": "Complete Success Rate (all criteria satisfied); report by benchmark creators",
+      "model_version": "GPT-6.2 Sol",
+      "observed_date": "2026-12-29",
+      "organization": "Yuming Fu и соавторы / CSU-JPG LabAtlas",
+      "rank": "",
+      "score": "15.6",
+      "source_date": "2026-12-21",
+      "source_type": "independent_benchmark",
+      "source_url": "https://csu-jpg.github.io/LabAtlas.github.io/",
       "unit": "percent"
     }
   ]
