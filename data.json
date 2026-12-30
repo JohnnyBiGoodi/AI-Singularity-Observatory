@@ -1300,7 +1300,10 @@
         "https://artificialanalysis.ai/articles/kimi-k3-2-flash",
         "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
         "https://www.kimi.com/news/kimi-k3-2-flash",
-        "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+        "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+        "https://platform.kimi.ai/docs/models",
+        "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "https://platform.kimi.ai/docs/pricing/chat"
       ],
       "title": "Moonshot выпустила Kimi K3.2 Flash: доступная модель с контекстом 1 млн токенов"
     },
@@ -1716,6 +1719,55 @@
         "https://artificialanalysis.ai/models/kimi-k3-2-flash"
       ],
       "title": "Artificial Analysis добавила результаты режимов рассуждений китайских моделей"
+    },
+    {
+      "achievement": "Отчёт 29 декабря 15:31 UTC: у анонимной библиотеки constantterm/gln (коммит 2e2c0bfdd88e, Lean/Mathlib 4.34.1, Apache-2.0) 129 496 файлов, 18 164 373 строки; пять из восьми проверок прошли, Comparator продолжался, две не дали вердикта из-за объёма экспорта. Проверка начата 28 декабря 19:22 UTC после сборки на отдельной изолированной машине. На 29 декабря 15:25 UTC ядро Lean в Comparator использовало 105 ГБ, paranoid kernel 132 ГБ. Challenge содержит 3 858 проверяемых теорем, включая 29 основных результатов и 3 829 вспомогательных. Отчёт подтверждает применение Claude Code на этапе проверки, роль ИИ при получении самих доказательств автор не раскрывает.",
+      "category": "mathematics",
+      "event_date": "2026-12-29",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2026-12-29-mit-gln-verification",
+      "model": "Claude Code при проверке; модели авторства доказательств не раскрыты",
+      "organization": "Andrew V. Sutherland (MIT) / constantterm",
+      "significance": "A",
+      "source_date": "2026-12-29",
+      "sources": [
+        "https://math.mit.edu/~drew/gln/",
+        "https://github.com/constantterm/gln"
+      ],
+      "title": "MIT: независимая проверка библиотеки Lean для взаимности Ленглендса"
+    },
+    {
+      "achievement": "Препринт Кан и Ким от 29 декабря (формализация завершена, по авторам, 20 декабря) утверждает существование n0: всякие два простых графа H,F на n≥n0 вершинах с (Δ(H)+1)(Δ(F)+1)≤n+1 можно уложить без общих рёбер. ChatGPT/Claude Fable использовались для развития и пересмотра доказательств и текста; Codex формализовал все 23 пронумерованных результата (заявление авторов). Авторы понимают общую стратегию, несут ответственность за текст. У и Пэн 27 декабря независимо представили другой препринт; исследователи определили стратегию, Antigravity и Codex помогали в поиске доказательства, скриптах проверки и формализации ключевых лемм; общие теоремы доказаны аналитически.",
+      "category": "mathematics",
+      "event_date": "2026-12-29",
+      "evidence_status": "preliminary",
+      "id": "2026-12-29-bec-large-graphs-preprints",
+      "model": "ChatGPT, Claude Fable, Codex; Antigravity, Codex",
+      "organization": "Dong Yeap Kang / Jaehoon Kim; Peiwei Wu / Qian Peng",
+      "significance": "B",
+      "source_date": "2026-12-29",
+      "sources": [
+        "https://hexagonmath.org/2612.10988v1",
+        "https://hexagonmath.org/2612.08993v1",
+        "https://github.com/dykang-math/BEC-lean"
+      ],
+      "title": "Два заявленных доказательства гипотезы Боллобаша — Элдриджа — Катлина для достаточно больших графов"
+    },
+    {
+      "achievement": "Препринт от 27 декабря: 124 задачи по 39 областям, десять агентных конфигураций, xhigh, одна попытка на задачу, до 4 часов, 1240 финальных решений и 25 886 промежуточных версий оценены на скрытых данных. Для GPT-6.3 Astra SII 1112 (95% ДИ 1070–1154), Claude Opus 5.6 1092 (1044–1137), GPT-6.2 Astra 1016 (965–1064). Средний нормированный итог 1,03 и 1,01 соответственно (не проценты); после исключения 17 задач с особенностями генерации данных разрыв рейтингов почти исчезает. Для сетки трёх Codex-конфигураций средние расходы по тарифам 21 декабря: Astra 6.3 $63, Astra 6.2 $75, Sol 6.2 $15; длительности 168, 209, 125 минут. Средние оценки 1,03/0,98/0,94. Для DeepSeek V4.1 Flash 1214 и предполагаемой 1017 разница нормированных средних 0,055 (95% ДИ 0,035–0,077), но провайдер сменил билд во время прогона 1017; возможна примесь нового билда. Для верхней и нижней троек агентов полнота реализации испробованных идей 80% против 46%.",
+      "category": "agents",
+      "event_date": "2026-12-27",
+      "evidence_status": "preliminary",
+      "id": "2026-12-27-science-intelligence-index",
+      "model": "GPT-6.3 Astra, GPT-6.2 Astra, GPT-6.2 Sol, Claude Opus 5.6 и другие",
+      "organization": "Hejia Geng / Zesen Huang",
+      "significance": "B",
+      "source_date": "2026-12-27",
+      "sources": [
+        "https://arxiv.org/abs/2612.44011",
+        "https://arxiv.org/html/2612.44011v1"
+      ],
+      "title": "Science Intelligence Index: итеративная оптимизация научных программ без вмешательства людей"
     }
   ],
   "posts": [
@@ -4914,6 +4966,120 @@
       "source_type": "independent_benchmark",
       "source_url": "https://csu-jpg.github.io/LabAtlas.github.io/",
       "unit": "percent"
+    },
+    {
+      "benchmark": "Science Intelligence Index: стоимость на задачу",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 13–14 декабря 2026 (Pacific), возможные повторные прогоны 15–16 декабря",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-astra63-cost",
+      "methodology": "Средняя оценка по публичным тарифам 21 декабря; без скидок, не счёт",
+      "model_version": "GPT-6.3 Astra",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "63",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Science Intelligence Index: длительность сессии",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 13–14 декабря 2026 (Pacific), возможные повторные прогоны 15–16 декабря",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-astra63-time",
+      "methodology": "Среднее время сессии агента, не человеческий эквивалент",
+      "model_version": "GPT-6.3 Astra",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "168",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "minutes"
+    },
+    {
+      "benchmark": "Science Intelligence Index: стоимость на задачу",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 16 декабря 2026 (Pacific)",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-astra62-cost",
+      "methodology": "Средняя оценка по публичным тарифам 21 декабря; без скидок, не счёт",
+      "model_version": "GPT-6.2 Astra",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "75",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Science Intelligence Index: длительность сессии",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 16 декабря 2026 (Pacific)",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-astra62-time",
+      "methodology": "Среднее время сессии агента, не человеческий эквивалент",
+      "model_version": "GPT-6.2 Astra",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "209",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "minutes"
+    },
+    {
+      "benchmark": "Science Intelligence Index: стоимость на задачу",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 13–14 декабря 2026 (Pacific), возможные повторные прогоны 15–16 декабря",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-sol62-cost",
+      "methodology": "Средняя оценка по публичным тарифам 21 декабря; без скидок, не счёт",
+      "model_version": "GPT-6.2 Sol",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "15",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "usd_per_task"
+    },
+    {
+      "benchmark": "Science Intelligence Index: длительность сессии",
+      "benchmark_version": "arXiv:2612.44011v1",
+      "conditions": "124 задачи, Codex, xhigh, 1 попытка, лимит 240 минут; тесты 13–14 декабря 2026 (Pacific), возможные повторные прогоны 15–16 декабря",
+      "direction": "lower",
+      "event_id": "2026-12-27-science-intelligence-index",
+      "measured_date": "",
+      "measurement_id": "sii-20261227-sol62-time",
+      "methodology": "Среднее время сессии агента, не человеческий эквивалент",
+      "model_version": "GPT-6.2 Sol",
+      "observed_date": "2026-12-30",
+      "organization": "Hejia Geng / Zesen Huang",
+      "rank": "",
+      "score": "125",
+      "source_date": "2026-12-27",
+      "source_type": "independent_research",
+      "source_url": "https://arxiv.org/html/2612.44011v1",
+      "unit": "minutes"
     }
   ]
 }
