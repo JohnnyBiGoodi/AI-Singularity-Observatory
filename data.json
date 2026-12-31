@@ -2230,6 +2230,15 @@
       "slug": "2026-12-31-mit-langlands-comparator",
       "title": "MIT: ядро Lean приняло формализованные утверждения о взаимности Ленглендса",
       "topic": "science"
+    },
+    {
+      "body": "31 декабря 2026 года\n\nНа Hugging Face появились веса Xing4.1-Flash лаборатории XingChen-AGI (Apache 2.0, около 572 ГБ). Модель ориентирована на программирование и длительную агентную работу: 285 млрд общих и 17 млрд активных параметров. По данным разработчиков, обучение проведено на 8192 китайских ускорителях Ascend 910C с MindSpore.\n\nПо сравнению с Xing4.1-Preview сохранён размер модели, но в разреженное внимание добавлен IndexShare: четыре слоя используют общие индексы. По заявлению авторов, это сокращает число операций индексатора на 75% в каждой группе слоёв, не означая такого же ускорения всего инференса. В собственном тестировании SWE-Bench ProMax (mini-swe-agent 2.4.6, 300 ходов, контекст 200K) получено 65,6 против 45 у DeepSeek V4.1 Flash 1017 и 61,8 у GLM-5.3.\n\nНезависимая оценка Artificial Analysis от 30 декабря: 33 балла Intelligence Index v5.1.1, 9-е место из 22 моделей с открытыми весами свыше 150 млрд параметров. Модель не лидер этого класса; точные даты тестов, сопоставимый прирост против Preview и стоимость задачи не раскрыты. Веса доступны, но требования к оборудованию высоки.\n\nИсточники: [Карточка Flash](https://huggingface.co/XingChen-AGI/Xing4.1-Flash) · [Preview](https://huggingface.co/XingChen-AGI/Xing4.1-Preview) · [Веса](https://huggingface.co/XingChen-AGI/Xing4.1-Flash/tree/main) · [Artificial Analysis](https://artificialanalysis.ai/models/xing4-1-flash) · [Дата оценки](https://artificialanalysis.ai/changelog)\n\n#LLM #Programming #AIAgents",
+      "date": "2026-12-31",
+      "event": "2026-12-30",
+      "message": 75,
+      "slug": "2026-12-31-xing41-flash",
+      "title": "China Telecom открыла веса Xing4.1-Flash: 285 млрд параметров и контекст 1 млн токенов",
+      "topic": "models"
     }
   ],
   "scores": [
