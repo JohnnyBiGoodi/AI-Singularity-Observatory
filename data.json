@@ -1918,6 +1918,89 @@
         "https://huggingface.co/Agnes-AI/Agnes-3.1-Flash"
       ],
       "title": "Agnes 3.1 Flash: открытая мультимодальная MoE с отдельной таблицей в RAM"
+    },
+    {
+      "achievement": "Редакция 30 декабря: 39 препринтов, геометрический аналог кривой над конечным полем для числовых полей; заявлены результаты о L-функциях, взаимности Ленглендса, гипотезах Рамануджана, Артина, Фонтена–Мазура, Блоха–Като. Документ 389 описывает 11 формальных задач, соответствующих только части серии. README репозитория относит рукописи к неназванной внутренней модели; среднее время по всему каталогу не равно времени выполнения семейства 389.",
+      "category": "mathematics",
+      "event_date": "2026-12-30",
+      "evidence_status": "claim",
+      "id": "2026-12-30-openai-arithmetic-tensor-curve",
+      "model": "Неназванная внутренняя модель OpenAI",
+      "organization": "OpenAI",
+      "significance": "A",
+      "source_date": "2026-12-30",
+      "sources": [
+        "https://github.com/openai/math/blob/main/lean/docs/389.md",
+        "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/README.md",
+        "https://github.com/openai/math/blob/main/README.md?plain=1"
+      ],
+      "title": "OpenAI: серия работ об арифметической тензорной кривой, семейство 389"
+    },
+    {
+      "achievement": "Отчёт MIT 1 января, последняя редакция 16:55 UTC. 11 задач, 8 проверок на каждую, все 88 exit 0; последний результат 06:26 UTC. Коммит a2bbc6fd79ca, Lean/Mathlib 4.34.1, три разрешённые стандартные аксиомы. Изолированная сборка 00:18–02:10 UTC (1 ч 52 мин), 53 886 модулей, 6 275 028 строк включая комментарии, 11 экспортов 130,7 ГБ, затем проверка отдельной машиной. Часть первичных параллельных прогонов остановлена из-за памяти; повторные проверки прошли. Comparator 4.36.0 и четыре дополнительные ядра; con-leche/con-ron 4.36.0 не поддержали тип, засчитанные 4.37.0-rc2 приняли. 11 challenge: Hecke RH, unramified Fontaine–Mazur, generalized Ramanujan, grand RH для стандартных и Rankin–Selberg L-функций, strong Artin, Langlands functoriality/group, weight–monodromy, Galois reciprocity, Hasse–Weil, Bloch–Kato order of vanishing в весе −1. Claude Code применялся для проверки.",
+      "category": "mathematics",
+      "event_date": "2027-01-01",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2027-01-01-mit-arithmetic-tensor-curve",
+      "model": "Неназванная внутренняя модель OpenAI; Claude Code при проверке",
+      "organization": "Andrew V. Sutherland (MIT) / OpenAI",
+      "significance": "A",
+      "source_date": "2027-01-01",
+      "sources": [
+        "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "https://github.com/openai/math/blob/main/lean/docs/389.md",
+        "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/README.md",
+        "https://github.com/openai/math/blob/main/README.md?plain=1"
+      ],
+      "title": "MIT: 88/88 формальных проверок семейства 389 OpenAI"
+    },
+    {
+      "achievement": "Отчёт 1 января 16:24 UTC. Команда проверки, а не авторы анонимного gln (2e2c0bfdd88e), с Claude Code вывела 52 более коротких утверждения из 29 главных теорем библиотеки. Формулировки импортируют Mathlib либо другие файлы формулировок, собственные определения явные; отдельные bridge-файлы выводят их из оригинальных теорем. Три набора: PCurvature (2 утверждения) 8/8, Langlands (22) 6/8, Further (28) 6/8; всего 20/24, четыре без вердикта из-за размера экспорта con-ron, ни одного отклонения. Последний Comparator 15:01 UTC, paranoid завершён 16:17 UTC. Отдельные рецензии формулировок исправили описания и комментарии, не пропозиции; одно добавленное утверждение не проверено рецензентами.",
+      "category": "mathematics",
+      "event_date": "2027-01-01",
+      "evidence_status": "independent_assessment_reported",
+      "id": "2027-01-01-mit-gln-bridges",
+      "model": "Claude Code при создании формулировок, выводов и проверках; исходное авторство gln неизвестно",
+      "organization": "Andrew V. Sutherland (MIT) / constantterm",
+      "significance": "A",
+      "source_date": "2027-01-01",
+      "sources": [
+        "https://math.mit.edu/~drew/gln/bridges/index.html",
+        "https://math.mit.edu/~drew/gln/",
+        "https://github.com/constantterm/gln"
+      ],
+      "title": "MIT: 52 формальных следствия библиотеки gln на языке Mathlib"
+    },
+    {
+      "achievement": "Препринт 30 декабря 17:58 UTC: 88 задач в восьми областях, 17 конфигураций, три раунда, по 264 намеченных траектории на конфигурацию, общий GPU-контейнер, 24 локальных специализированных модели, 5 часов на задачу; проверка результата программами и мультимодальными оценщиками. Claude Opus 5.6 Max/Claude Code 62,34 балла из100, 221,6 мин, 37,12 млн суммарных токенов; GPT-6.3 Astra Max/Codex 59,30, 235,1 мин, 23,98 млн; GPT-6.2 Astra Max/Codex 55,30, 122 мин, 19,20 млн. 70,5% нулевых оценок связаны с отсутствием результата или провалом проверок допуска. В одной оболочке OpenCode Max MiniMax M4 28,77, Kimi K3.1 Pro 26,09, GLM-5.4 24,14, DeepSeek V4.1 Flash 23,84 (билд не раскрыт).",
+      "category": "agents",
+      "event_date": "2026-12-30",
+      "evidence_status": "preliminary",
+      "id": "2026-12-30-omniale",
+      "model": "Claude Opus 5.6, GPT-6.3 Astra, GPT-6.2 Astra, MiniMax M4 и другие",
+      "organization": "Jiahao Wang и соавторы / Nanjing University, Alibaba Token Hub",
+      "significance": "B",
+      "source_date": "2026-12-30",
+      "sources": [
+        "https://arxiv.org/abs/2612.48994",
+        "https://arxiv.org/html/2612.48994v1"
+      ],
+      "title": "OmniALE: задачи профессионального мультимедийного производства для агентов"
+    },
+    {
+      "achievement": "2 января на официальной странице организации MiniMaxAI на Hugging Face зафиксирован ожидаемый выпуск открытых весов 4 января 2027 (Current ETA). На момент проверки карточка Upcoming release, веса ещё не доступны.",
+      "category": "models",
+      "event_date": "2027-01-02",
+      "evidence_status": "forecast",
+      "id": "2027-01-02-minimax-m4-weight-eta",
+      "model": "MiniMax M4",
+      "organization": "MiniMax",
+      "significance": "B",
+      "source_date": "2027-01-02",
+      "sources": [
+        "https://huggingface.co/MiniMaxAI/MiniMax-M4"
+      ],
+      "title": "MiniMax M4: карточка ожидаемого выпуска весов"
     }
   ],
   "posts": [
